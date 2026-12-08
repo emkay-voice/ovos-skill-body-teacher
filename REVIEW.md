@@ -54,5 +54,5 @@ Questions we have:
    dad *if you feel safe with them* – never assuming it is the parents.
 
 What happens if a child tells something serious is not in this skill: it is
-the shared safety layer in ovos-teacher-core (teacher-core#20), which every
+the shared safety layer in ovos-teacher-core (docs/safety.md), which every
 teacher has, and its texts are reviewed there.

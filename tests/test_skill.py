@@ -1,12 +1,11 @@
-"""The skill on a fake bus: off until a parent turns it on, locked without the
-safety layer, and when on – a lesson that keeps nothing but "gone through"."""
+"""The skill on a fake bus: off until a parent turns it on, the safety layer
+always there, and when on – a lesson that keeps nothing but "gone through"."""
 import json
 
 import pytest
 from ovos_bus_client.message import Message
 from ovos_utils.fakebus import FakeBus
 
-import ovos_skill_body_teacher as body
 from ovos_skill_body_teacher import BodyTeacherSkill
 
 
@@ -32,8 +31,7 @@ def skill(tmp_path, monkeypatch):
     s.shutdown()
 
 
-def turn_on(skill, monkeypatch, level="1", safety=True):
-    monkeypatch.setattr(body, "safety_layer_ready", lambda: safety)
+def turn_on(skill, monkeypatch, level="1"):
     skill.settings["max_level"] = level
     skill._settings_changed()
 
@@ -68,28 +66,22 @@ def test_off_it_answers_nothing(skill):
     assert not skill.can_converse(Message("x", {"utterances": ["ja"]}))
 
 
-def test_turned_on_but_no_safety_layer_is_locked(skill, monkeypatch):
-    turn_on(skill, monkeypatch, safety=False)
-    assert skill.state() == "locked" and not skill.active
-    assert skill._on == set()
-    assert "låst" in status(skill) and "teacher-core#20" in status(skill)
-    skill.handle_lesson(Message("x", {"utterance": "lær mig om kroppen"}))
-    assert skill.said == []
-    assert skill.quick_answer("hvad er en livmoder") is None
-
-
-def test_the_real_teacher_core_has_no_safety_layer_yet():
-    # when teacher-core#20 lands this fails, and the lock opens by itself
-    assert body.safety_layer_ready() is False
+def test_the_safety_layer_is_never_behind_the_switch(skill):
+    # off, nothing of the subject – but "I need help" is there (teacher-core's safety_help)
+    registered = [i[0] for i in skill.intent_service.registered_intents]
+    assert "safety_help.intent" in registered
+    assert "lesson.intent" not in registered
 
 
 def test_on_registers_and_off_takes_away(skill, monkeypatch):
     turn_on(skill, monkeypatch)
     assert skill.state() == "on" and {"lesson.intent", "demo.intent", "switch_learner.intent"} <= skill._on
+    assert "safety_help.intent" not in skill._on        # registered from the start, never taken away
     assert "niveau 1" in status(skill)
     skill.settings["max_level"] = "0"
     skill._settings_changed()
     assert skill._on == set() and not skill.active
+    assert "safety_help.intent" in [i[0] for i in skill.intent_service.registered_intents]
 
 
 @pytest.mark.parametrize("value", [None, "", "x", "-3"])
@@ -134,6 +126,18 @@ def test_stopped_half_way_keeps_nothing(skill, monkeypatch):
     skill.answers = ["stop"]
     skill.handle_lesson(Message("x", {"utterance": "lær mig om familier"}))
     assert not learner.get("teachers", {}).get("body", {}).get("families", {}).get("covered_at")
+
+
+def test_a_child_telling_something_serious_stops_the_lesson_and_nothing_is_kept(skill, monkeypatch):
+    turn_on(skill, monkeypatch)
+    learner = skill.progress.add("Ida", "g1")
+    skill.answers = ["ja", "min onkel slår mig"]
+    skill.handle_lesson(Message("x", {"utterance": "lad os øve min krop er min"}))
+    t = text(skill)
+    assert "Vi stopper lektionen nu" in t and "ring" in t        # teacher-core's safety layer took over
+    assert "Tak, fordi du var med" not in t                       # no bye, no summary
+    assert not learner.get("teachers", {}).get("body", {}).get("my_body", {}).get("covered_at")
+    assert "slår" not in json.dumps(skill.progress.data, ensure_ascii=False)
 
 
 def test_body_parts_are_heard_by_name(skill, monkeypatch):

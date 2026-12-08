@@ -7,16 +7,16 @@ Built on ovos-teacher-core. What makes it different from the other teachers:
   the highest level, by the child's age. Until then the skill registers none
   of its intents, answers no questions in OVOS' common query and does nothing
   on the bus – the topic is simply not its to answer.
-* **Locked without the safety layer.** Even when turned on, it stays off
-  until ovos-teacher-core has the shared safety layer (teacher-core#20), which
-  takes over if a child tells something serious.
+* **On top of the safety layer.** teacher-core's safety layer (docs/safety.md)
+  listens in every lesson here too, and takes over if a child tells something
+  serious. It is never behind the parent's switch: "I need help" works even
+  when the teacher is off.
 * **Nothing about the child is kept.** No scores, no answers, no levels –
   only that a topic was gone through (lesson.py). It never asks about the
   child's own body, feelings or experiences, and it doesn't ask for a name.
 * **Not reviewed yet.** Every text is a draft until people who work with
   children have read it (REVIEW.md); the board says so.
 """
-import importlib.util
 from os.path import dirname, join
 
 from ovos_teacher_core import board as _board
@@ -28,22 +28,13 @@ from . import pictures
 from .engines import LEVELS, PARTS, all_engines
 from .lesson import BodyLesson, covered_at
 
-#: the module teacher-core#20 is expected to add; until it is there, the
-#: teacher can't be turned on
-SAFETY_MODULE = "ovos_teacher_core.safety"
 #: the words that are a concept of their own, and the topic an example comes from
 CONCEPTS = {"penis": "body_parts", "vulva": "body_parts", "testicles": "body_parts", "navel": "body_parts",
             "private_parts": "body_parts", "womb": "babies", "foster_family": "families"}
+#: teacher-core's intents that are never behind the parent's switch
+ALWAYS = ("safety_help",)
 #: the families' words under the figures
 ROLES = ("mum", "dad", "parent", "grownup", "grandma", "grandpa", "foster_parent", "child")
-
-
-def safety_layer_ready() -> bool:
-    """Has the installed ovos-teacher-core the shared safety layer?"""
-    try:
-        return importlib.util.find_spec(SAFETY_MODULE) is not None
-    except (ImportError, ValueError):
-        return False
 
 
 class BodyTeacherSkill(TeacherSkill):
@@ -81,7 +72,7 @@ class BodyTeacherSkill(TeacherSkill):
         self.settings_change_callback = self._settings_changed
         self._apply_gate()
 
-    # ---- the parent's switch, and the lock -------------------------------------
+    # ---- the parent's switch -------------------------------------------------------
     @property
     def max_level(self) -> int:
         """The highest level a parent chose in the control panel; 0: off."""
@@ -93,13 +84,10 @@ class BodyTeacherSkill(TeacherSkill):
 
     @property
     def active(self) -> bool:
-        return self.max_level > 0 and safety_layer_ready()
+        return self.max_level > 0
 
     def state(self) -> str:
-        """"off", "locked" (turned on, but no safety layer) or "on"."""
-        if self.max_level == 0:
-            return "off"
-        return "on" if safety_layer_ready() else "locked"
+        return "on" if self.active else "off"
 
     def allowed_topics(self):
         if not self.active:
@@ -115,6 +103,8 @@ class BodyTeacherSkill(TeacherSkill):
             self._on.add(intent_file)
 
     def _register_core_intent(self, name, handler):
+        if name in ALWAYS:                   # the safety layer is never switched off
+            return super()._register_core_intent(name, handler)
         self._core_intents[name] = handler
         if self.active:
             super()._register_core_intent(name, handler)
@@ -145,7 +135,7 @@ class BodyTeacherSkill(TeacherSkill):
         self.log.info(f"{self.skill_id}: {self.state()}, level {self.max_level}")
 
     def handle_status(self, message):
-        """The control panel's status line: off, locked or on (and at which level)."""
+        """The control panel's status line: off, or on and up to which level."""
         r = self._teacher().renderer
         state = self.state()
         self.bus.emit(message.response({"items": [{"name": r.line("status_" + state, {"level": self.max_level})}]}))

@@ -29,10 +29,12 @@ registers none of its intents and answers nothing about the subject – not in a
 lesson, not as an answer to a question asked of the assistant. Set an access
 code on the control panel, so only grown-ups can change it.
 
-It is also **locked** until ovos-teacher-core has the shared safety layer
-([teacher-core#20](https://github.com/emkay-voice/ovos-teacher-core/issues/20)):
-what every teacher does if a child tells something serious. Turned on without
-it, the control panel says it is locked, and the teacher stays off.
+**The safety layer is always there.** ovos-teacher-core's safety layer
+([docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md))
+listens in every lesson here too. If a child tells something serious, the
+lesson stops, the teacher answers calmly, points to a grown-up the child feels
+safe with and to the helpline, and nothing about it is kept. It is never
+behind the parent's switch: "I need help" works even when the teacher is off.
 
 ## Examples
 

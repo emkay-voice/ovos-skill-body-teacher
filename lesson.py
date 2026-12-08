@@ -15,8 +15,8 @@ for the learner who is current, if there is one) – and only when it was
 finished. A demo ("show me the body teacher's examples") says the questions
 and the answers without asking anything, and remembers nothing.
 
-The text in and text out is teacher-core's Session, so the safety layer
-(teacher-core#20) can look at every answer the child gives here too.
+The text in and text out is teacher-core's Session, so its safety layer
+(docs/safety.md) hears every answer the child gives here too.
 """
 import time
 from typing import List, Optional
