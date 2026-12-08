@@ -1,13 +1,21 @@
 {
+ "teacher.answer_seconds": "Time to think (seconds)",
+ "teacher.answer_seconds.hint": "How long the teacher waits quietly for an answer – listening again now and then – before asking once more. Some children like a long think.",
+ "teacher.answer_questions": "Answer questions",
+ "teacher.show_board": "Write on the screen",
+ "teacher.show_board.hint": "While the teacher talks, the problem and the working are written on the screen – hearing and reading go well together. Turn it off on a device without a screen: then the parts that need a picture are left out.",
+ "teacher.demo": "Show every topic",
  "body.title": "Body Teacher (working name)",
  "body.intro": "The body, families and – later – puberty, relationships and sexuality, taught factually and right for the child's age, as at school. The teacher never asks about the child's own experiences and keeps nothing personal – only which topics have been gone through.",
  "body.not_reviewed": "Draft: none of the texts have been reviewed by professionals yet. For internal testing only – it won't be in the Emkay store until they have.",
  "body.status": "Status",
  "body.max_level": "Turned on for",
- "body.max_level.hint": "The teacher is off until you choose a level. Choose the highest level that fits the child's age. The next levels come once the texts have been reviewed. Set an access code on the control panel so only grown-ups can change it.",
+ "body.max_level.hint": "The teacher is off until you choose a level. Choose the highest level that fits the child's age – the lower levels are included. The grown-ups' level (how to talk with children about the body and sexuality) is included whenever the teacher is on. Set an access code on the control panel so only grown-ups can change it.",
  "body.max_level.0": "Off",
  "body.max_level.1": "Level 1 – My body (about 4–8)",
  "body.practice_count": "Questions per topic",
  "body.practice_count.hint": "How many questions the teacher asks after telling.",
- "body.answer_questions.hint": "When the teacher is on: answer questions like \"what is a womb?\" – only within the chosen level – and offer to learn more."
+ "body.answer_questions.hint": "When the teacher is on: answer questions like \"what is a womb?\" – only within the chosen level – and offer to learn more.",
+ "body.max_level.2": "Level 2 – The body changes (about 9–12)",
+ "body.max_level.3": "Level 3 – Sexuality and relationships (about 13–17)"
 }

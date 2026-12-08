@@ -1,0 +1,7 @@
+# periods: the first questions, then all of them.
+- id: basic
+  grade: g3
+  params: {set: basic}
+- id: more
+  grade: g5
+  params: {set: more}

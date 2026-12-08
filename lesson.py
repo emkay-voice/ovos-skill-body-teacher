@@ -19,7 +19,7 @@ The text in and text out is teacher-core's Session, so its safety layer
 (docs/safety.md) hears every answer the child gives here too.
 """
 import time
-from typing import List, Optional
+from typing import Callable, List, Optional
 
 from ovos_teacher_core.lesson import Session, Teacher
 
@@ -36,8 +36,10 @@ class BodyLesson(Session):
     """One topic – or, in a demo, several one after the other."""
 
     def __init__(self, teacher: Teacher, engine_ids: List[str], learner: Optional[dict] = None,
-                 count: int = 4, which: str = "basic", demo: bool = False, seed: Optional[int] = None):
+                 count: int = 4, which: str = "basic", demo: bool = False, seed: Optional[int] = None,
+                 facts: Optional[Callable[[str], list]] = None):
         super().__init__(teacher, seed)
+        self.facts = facts or (lambda topic: [])   # the user's country: age of consent, where to get help
         self.topics = [teacher.engines[e] for e in engine_ids]
         self.engine = self.topics[0]
         self.learner = learner
@@ -75,6 +77,8 @@ class BodyLesson(Session):
         while self.r.has(f"teach_{self.eid}_{n}"):
             self.say(f"teach_{self.eid}_{n}")
             n += 1
+        for key, data in self.facts(self.eid):      # what is true where the user lives
+            self.say(key, data)
 
     def _questions(self):
         # the first questions the first time; all of them once the topic has been gone through

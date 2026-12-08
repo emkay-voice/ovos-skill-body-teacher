@@ -7,6 +7,13 @@
   five grown-ups you feel safe with.
 * ``growing`` – a tiny dot that grows into a baby.
 * ``family`` – simple figures with a word under each (mum, dad, grandma …).
+* ``growing_up`` – three plain figures, a child growing taller (puberty).
+* ``calendar`` – a month with a few days marked (periods).
+* ``hearts`` – two figures and a heart (friendship, being in love, relationships).
+* ``bubble`` – two speech bubbles, a question and a yes (consent).
+* ``phone`` – a phone with a shield (online, images).
+* ``shield`` – a shield with a tick (protection).
+* ``people`` – many figures in many colours (sexuality and gender, porn and reality).
 
 No photos. The figures have no hair, clothes or features that say boy or
 girl: the words under them do that. Everything is drawn in a box of 400 × 520
@@ -159,6 +166,61 @@ def _family(kind, words):
     return out
 
 
+def _growing_up():
+    return "".join(_figure(x, 440, False, c, None, scale=sc) for x, c, sc in
+                   ((80, COLOURS["child"], 0.75), (200, COLOURS["adult"][1], 1.0), (320, COLOURS["adult"][0], 1.25)))
+
+
+def _calendar():
+    out = [f'<rect x="40" y="110" width="320" height="300" rx="24" fill="none" stroke="{LINE}" stroke-width="10"/>',
+           f'<path d="M40 170 H360" stroke="{LINE}" stroke-width="10"/>',
+           f'<path d="M110 90 V130 M290 90 V130" stroke="{LINE}" stroke-width="12" stroke-linecap="round"/>']
+    for k in range(28):
+        cx, cy = 76 + (k % 7) * 41, 204 + (k // 7) * 52
+        lit = k in (3, 4, 5, 6)
+        out.append(f'<circle cx="{cx}" cy="{cy}" r="{13 if lit else 7}" fill="{"#ef5b5b" if lit else "#8fa3bf"}"/>')
+    return "".join(out)
+
+
+def _hearts():
+    return (_figure(120, 440, False, COLOURS["adult"][0]) + _figure(280, 440, False, COLOURS["adult"][1])
+            + _heart(200, 150, 40))
+
+
+def _bubble():
+    return (f'<path d="M40 80 H250 Q270 80 270 100 V190 Q270 210 250 210 H110 L70 250 V210 H60 Q40 210 40 190 Z" '
+            f'fill="{COLOURS["adult"][0]}"/>'
+            f'<text x="155" y="170" {FONT} font-size="90" font-weight="bold" fill="{LINE}" text-anchor="middle">?</text>'
+            f'<path d="M150 270 H340 Q360 270 360 290 V380 Q360 400 340 400 H330 V440 L290 400 H170 Q150 400 150 380 Z" '
+            f'fill="{COLOURS["adult"][1]}"/>'
+            f'<path d="M210 335 L245 370 L305 300" fill="none" stroke="{LINE}" stroke-width="16" stroke-linecap="round" '
+            f'stroke-linejoin="round"/>')
+
+
+def _shield(x=200, y=90, w=200):
+    h = w * 1.2
+    return (f'<path d="M{x} {y} L{x + w / 2} {y + h * 0.18} V{y + h * 0.5} Q{x + w / 2} {y + h * 0.85} {x} {y + h} '
+            f'Q{x - w / 2} {y + h * 0.85} {x - w / 2} {y + h * 0.5} V{y + h * 0.18} Z" fill="{COLOURS["adult"][1]}"/>'
+            f'<path d="M{x - w * 0.2} {y + h * 0.52} L{x - w * 0.03} {y + h * 0.68} L{x + w * 0.24} {y + h * 0.36}" '
+            f'fill="none" stroke="{LINE}" stroke-width="{w * 0.08:.0f}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def _phone():
+    return (f'<rect x="110" y="60" width="180" height="360" rx="30" fill="none" stroke="{LINE}" stroke-width="12"/>'
+            f'<circle cx="200" cy="390" r="10" fill="{LINE}"/>'
+            + _shield(200, 150, 110))
+
+
+def _people():
+    colours = COLOURS["adult"] + [COLOURS["child"], "#8fa3bf"]
+    return "".join(_figure(70 + (k % 4) * 87, 250 + (k // 4) * 200, False, colours[k % len(colours)],
+                           None, scale=0.8) for k in range(8))
+
+
+OTHER = {"growing_up": _growing_up, "calendar": _calendar, "hearts": _hearts, "bubble": _bubble,
+         "phone": _phone, "shield": _shield, "people": _people}
+
+
 def svg(drawing, x, y, w, h, words=lambda role: None) -> str:
     """The drawing as an SVG group, fitted into the box (x, y, w, h).
     ``words(role)`` gives the word under a figure in a family picture."""
@@ -173,6 +235,8 @@ def svg(drawing, x, y, w, h, words=lambda role: None) -> str:
         inner = _growing()
     elif picture == "family":
         inner = _family(drawing.get("family"), words)
+    elif picture in OTHER:
+        inner = OTHER[picture]()
     else:
         return ""
     s = min(w / W, h / H)

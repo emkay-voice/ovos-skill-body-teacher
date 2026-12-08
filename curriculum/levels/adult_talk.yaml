@@ -1,0 +1,7 @@
+# adult_talk: the first questions, then all of them.
+- id: basic
+  grade: g10
+  params: {set: basic}
+- id: more
+  grade: g10
+  params: {set: more}

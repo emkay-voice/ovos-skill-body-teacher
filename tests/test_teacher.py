@@ -8,8 +8,8 @@ import pytest
 from ovos_teacher_core import curriculum
 from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
 
-from ovos_skill_body_teacher import pictures
-from ovos_skill_body_teacher.engines import LEVELS, PARTS, all_engines
+from ovos_skill_body_teacher import facts, pictures
+from ovos_skill_body_teacher.engines import ADULT, LEVELS, PARTS, all_engines
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE = ROOT / "locale"
@@ -33,7 +33,14 @@ def test_curriculum():
 
 
 def test_every_engine_is_in_a_level():
-    assert sorted(e for topics in LEVELS.values() for e in topics) == sorted(e.id for e in ENGINES)
+    assert sorted([e for topics in LEVELS.values() for e in topics] + ADULT) == sorted(e.id for e in ENGINES)
+
+
+def test_the_levels_match_the_engines():
+    by_id = {e.id: e for e in ENGINES}
+    for level, topics in LEVELS.items():
+        assert all(by_id[t].body_level == level for t in topics)
+    assert all(by_id[t].body_level == 4 for t in ADULT)
 
 
 @pytest.mark.parametrize("lang", LANGS)
@@ -99,3 +106,44 @@ def test_the_private_parts_are_named_not_drawn():
     # the swimwear covers them; the ring shows where, and the words say what
     body = pictures.svg({"picture": "body", "highlight": "private"}, 0, 0, 400, 520)
     assert pictures.SWIM in body
+
+
+# ---- the country facts -------------------------------------------------------------
+
+def test_every_country_has_a_source_and_a_date():
+    for cc, c in facts.countries().items():
+        assert c.get("age_of_consent") and c.get("age_source", "").startswith("https://") and c.get("checked"), cc
+        for line in c.get("advice", []) + c.get("images", []):
+            assert line["source"].startswith("https://") and line["checked"], (cc, line["name"])
+            assert line.get("number") or line.get("web"), (cc, line["name"])
+
+
+def test_the_facts_for_denmark_the_us_and_elsewhere():
+    assert facts.lines("consent", "DK")[0] == ("facts_age", {"country": "DK", "age": 15})
+    assert facts.lines("consent", "us")[0][0] == "facts_age_range"
+    assert facts.lines("consent", None) == [("facts_age_unknown", {})]
+    assert [k for k, _ in facts.lines("protection", "DK")] == ["facts_advice", "facts_advice"]
+    assert facts.lines("protection", "SE") == [("facts_advice_none", {})]
+    assert facts.lines("images", "GB")[0][0] == "facts_images_web"
+    assert facts.lines("online", "XX") == [("facts_images_none", {})]
+    assert facts.lines("puberty", "DK") == []
+    assert facts.grouped("70202281") == "70 20 22 81"
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_country_and_fact_can_be_said(lang):
+    d = LOCALE / lang
+    for cc in facts.countries():
+        assert (d / f"country_{cc.lower()}.dialog").is_file()
+    for key in ("facts_age", "facts_age_range", "facts_age_unknown", "facts_age_note", "facts_advice",
+                "facts_advice_none", "facts_images_phone", "facts_images_web", "facts_images_none"):
+        assert (d / f"{key}.dialog").is_file()
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_label_on_the_control_panel_has_a_text(lang):
+    import json
+    page = (ROOT / "controlpanel.json").read_text(encoding="utf-8")
+    texts = json.loads((LOCALE / lang / "controlpanel.json").read_text(encoding="utf-8"))
+    used = set(re.findall(r'"((?:body|teacher)\.[a-z_.0-9]+)"', page))      # common.* is the panel's own
+    assert sorted(used - set(texts)) == []

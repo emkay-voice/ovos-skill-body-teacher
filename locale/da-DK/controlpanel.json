@@ -1,13 +1,21 @@
 {
+ "teacher.answer_seconds": "Betænkningstid (sekunder)",
+ "teacher.answer_seconds.hint": "Hvor længe læreren venter stille på et svar – og lytter igen undervejs – før den spørger igen. Nogle børn tænker længe, og det er helt fint.",
+ "teacher.answer_questions": "Svar på spørgsmål",
+ "teacher.show_board": "Skriv på skærmen",
+ "teacher.show_board.hint": "Mens læreren taler, står opgaven og udregningen på skærmen – man hører og læser godt sammen. Slå det fra på en enhed uden skærm: så springes de dele over, der kræver et billede.",
+ "teacher.demo": "Vis alle emner",
  "body.title": "Kropslærer (arbejdsnavn)",
  "body.intro": "Kroppen, familier og – senere – pubertet, relationer og seksualitet, fortalt sagligt og alderssvarende som i skolen. Læreren spørger aldrig ind til barnets egne oplevelser og gemmer ikke noget personligt – kun hvilke emner der er gennemgået.",
  "body.not_reviewed": "Kladde: Teksterne er ikke gennemset af fagfolk endnu. Kun til intern test – den kommer ikke i Emkay-butikken før gennemsyn.",
  "body.status": "Status",
  "body.max_level": "Slået til for",
- "body.max_level.hint": "Læreren er slået fra, til du vælger et niveau. Vælg det højeste niveau, der passer til barnets alder. De næste niveauer kommer, når teksterne er gennemset. Sæt en adgangskode på kontrolpanelet, så kun voksne kan ændre det.",
+ "body.max_level.hint": "Læreren er slået fra, til du vælger et niveau. Vælg det højeste niveau, der passer til barnets alder – de lavere niveauer er med. Voksenniveauet (hvordan man taler med børn om krop og seksualitet) er med, når læreren er slået til. Sæt en adgangskode på kontrolpanelet, så kun voksne kan ændre det.",
  "body.max_level.0": "Fra",
  "body.max_level.1": "Niveau 1 – Min krop (ca. 4–8 år)",
  "body.practice_count": "Spørgsmål pr. emne",
  "body.practice_count.hint": "Hvor mange spørgsmål læreren stiller efter at have fortalt.",
- "body.answer_questions.hint": "Når læreren er slået til: svar på spørgsmål som \"hvad er en livmoder?\" – kun inden for det valgte niveau – og tilbyd at lære mere."
+ "body.answer_questions.hint": "Når læreren er slået til: svar på spørgsmål som \"hvad er en livmoder?\" – kun inden for det valgte niveau – og tilbyd at lære mere.",
+ "body.max_level.2": "Niveau 2 – Kroppen forandrer sig (ca. 9–12 år)",
+ "body.max_level.3": "Niveau 3 – Seksualitet og relationer (ca. 13–17 år)"
 }

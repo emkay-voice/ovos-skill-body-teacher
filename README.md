@@ -45,8 +45,14 @@ When turned on:
 - "Where do babies come from?", "hvor kommer babyer fra?"
 - "Teach me about families", "lær mig om familier"
 - "Show me all the body teacher examples" – every topic, told and answered, nobody asked
-- Asked of the assistant: "what is a womb?", "hvad er en plejefamilie?" – only words within the chosen level
+- "Teach me about puberty", "lær mig om samtykke", "teach me about contraception" – within the chosen level
+- "How do I talk with my child about the body?" – the grown-ups' level
+- "Can I ask you something private?", "må jeg spørge dig om noget privat?" – from level 3, nothing kept
+- Asked of the assistant: "what is a womb?", "hvad er klamydia?" – only words within the chosen level
 - During a lesson: "say it again", "I don't know", "stop"
+
+A topic above the chosen level gets one answer: "That's a good question to
+ask a grown-up you feel safe with."
 
 ## Level 1 – "My body" (about age 4–8)
 
@@ -61,8 +67,47 @@ Each topic is told first, with the picture on the board, then a few questions
 about made-up situations or facts. Whatever the answer, the teacher says why –
 that is the lesson. Nothing is graded.
 
-Levels 2–4 (puberty; sexuality and relationships; for grown-ups) are in the
-plan and come after review.
+## Level 2 – "The body changes" (about age 9–12)
+
+| Topic | What |
+|---|---|
+| **The body changes** | Puberty for all genders: when (between about 8 and 14), hair, sweat, voice, breasts, wet dreams, hormones, and that it's normal to feel unsure |
+| **Periods and hygiene** | What a period is, nothing to be ashamed of, sport and swimming, washing, tummy ache, asking the school nurse – for everybody to know |
+| **Friendship and being in love** | Falling in love – with any gender, or not at all – friendships that change, no teasing, saying no also to a boyfriend or girlfriend |
+| **Boundaries and consent** | A free yes, silence isn't yes, changing your mind, pressure, reading someone's face |
+| **Online** | The patterns – a stranger asking for pictures, gifts and "our secret", forwarding, blocking and reporting, threats – never actual lines. Where to get help in the user's country |
+
+## Level 3 – "Sexuality and relationships" (about age 13–17)
+
+| Topic | What |
+|---|---|
+| **Sexuality and gender** | Hetero, gay, bi, asexual, transgender, non-binary – facts and respect; neutral where laws and politics disagree |
+| **Consent and the age of consent** | A free, active and always revocable yes; asleep or drunk can't consent; couples ask too; gifts and threats; the age of consent in the user's country |
+| **Contraception and STIs** | Condoms, the pill, emergency contraception, pregnancy the first time, STIs that show no signs, getting tested – and where to get advice in the user's country |
+| **Good and unhealthy relationships** | Respect and trust versus jealousy, control, pressure and violence |
+| **Nude images and sextortion** | Under 18 is illegal to pass on (with exceptions in some countries for young people's own pictures), sharing without consent, don't pay, it's never your fault, getting pictures taken down in the user's country |
+| **Porn and reality** | Made to entertain, not to teach; real bodies differ; consent often isn't shown; for adults |
+
+**Ask anonymously.** From level 3 a young person can say "can I ask you
+something private?". The teacher answers from its own texts, within the level,
+and keeps nothing. Anything serious goes to the safety layer first. Below
+level 3 the answer is "ask a grown-up you feel safe with".
+
+## Level 4 – for grown-ups
+
+How to talk with children about the body and sexuality, age by age, and a few
+myths ("does talking about it make them start earlier?" – no). It is not a
+step on the age ladder: it is on whenever the teacher is on, and the teacher
+never picks it for a child by itself.
+
+## Facts for the user's country
+
+The age of consent, advice lines and where to get help with nude images
+depend on the country in `location` (mycroft.conf). They're in
+[countries.json](countries.json), each with a source and the date it was
+checked. Denmark has Privatsnak, Sexlinien and Red Barnet's SletDet; the UK
+Report Remove; the US Take It Down. A country without an entry gets a general
+sentence and "a grown-up you feel safe with".
 
 ## Ground rules
 
@@ -85,7 +130,7 @@ remembered, and nor is anything in a demo.
 
 ## Settings
 
-In the control panel: **Turned on for** (off, or the highest level), the
+In the control panel: **Turned on for** (off, or level 1, 2 or 3 – the levels below are included), the
 number of questions per topic, how long it waits for an answer, whether it
 answers questions asked of the assistant (only when turned on, only within the
 level), and whether it writes on the screen. The board always says the texts

@@ -22,3 +22,41 @@ g1:
 g2:
 - goal: families_more
   practise: [families/more, babies/more]
+
+# Level 2, "The body changes" (about 9–12), and level 3, "Sexuality and
+# relationships" (about 13–17) – the same sources, the age bands 9–12 and
+# 12–15/15+. Level 4 is for grown-ups (g10 here only because the map needs a
+# grade): how to talk with children about the body and sexuality.
+g3:
+- goal: puberty
+  practise: [puberty/basic, periods/basic]
+- goal: friendship_and_love
+  practise: [feelings/basic]
+- goal: everyday_consent
+  practise: [boundaries/basic]
+- goal: safe_online
+  practise: [online/basic]
+g5:
+- goal: puberty_more
+  practise: [puberty/more, periods/more, feelings/more]
+- goal: consent_and_online_more
+  practise: [boundaries/more, online/more]
+g7:
+- goal: sexuality_and_gender
+  practise: [identity/basic]
+- goal: consent_and_the_law
+  practise: [consent/basic]
+- goal: protection
+  practise: [protection/basic]
+- goal: good_relationships
+  practise: [relationships/basic]
+- goal: images_and_the_law
+  practise: [images/basic]
+- goal: porn_and_reality
+  practise: [porn/basic]
+g9:
+- goal: sexuality_and_relationships_more
+  practise: [identity/more, consent/more, protection/more, relationships/more, images/more, porn/more]
+g10:
+- goal: talking_with_children
+  practise: [adult_talk/basic, adult_talk/more]
