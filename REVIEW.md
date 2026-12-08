@@ -22,6 +22,12 @@ changes to that language being reviewed, and this file says by whom and when.
 
 ## What to look at
 
+The easiest way in is the review sheet: every text, level by level, with
+each question's right answer and explanation – [docs/review/da-DK.md](docs/review/da-DK.md)
+in Danish and [docs/review/en-US.md](docs/review/en-US.md) in English. It is
+written from the texts by `tools/review_sheet.py`, and the tests check it is
+up to date.
+
 All the texts a child hears are in `locale/da-DK/` and `locale/en-US/`:
 
 | Files | What |

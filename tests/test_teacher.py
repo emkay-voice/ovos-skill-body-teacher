@@ -147,3 +147,13 @@ def test_every_label_on_the_control_panel_has_a_text(lang):
     texts = json.loads((LOCALE / lang / "controlpanel.json").read_text(encoding="utf-8"))
     used = set(re.findall(r'"((?:body|teacher)\.[a-z_.0-9]+)"', page))      # common.* is the panel's own
     assert sorted(used - set(texts)) == []
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_the_review_sheets_are_up_to_date(lang):
+    # python tools/review_sheet.py after changing a text
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("review_sheet", ROOT / "tools" / "review_sheet.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    assert (ROOT / "docs" / "review" / f"{lang}.md").read_text(encoding="utf-8") == module.sheet(lang)
