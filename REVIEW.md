@@ -1,0 +1,58 @@
+# Review
+
+**Status: not reviewed.** Every text in this skill is a draft. Until people
+who work with children have read and corrected them, the skill is for
+internal testing only and won't go in the Emkay store.
+
+I'd like to ask an organisation like Sex & Samfund (who run Uge Sex), and
+the texts that overlap the Rights Teacher (my body is mine, safe grown-ups,
+secrets) should agree with what Børns Vilkår or Red Barnet say.
+
+## How a text is marked
+
+- Every dialog file starts with
+  `# DRAFT – not reviewed by professionals yet (see REVIEW.md)`. The test
+  `test_every_dialog_is_marked_as_not_reviewed` checks it.
+- The board says "Draft – not reviewed by professionals. For testing only."
+  on every picture.
+- The control panel and the README say so too.
+
+When a language has been reviewed, the line comes off its dialogs, the test
+changes to that language being reviewed, and this file says by whom and when.
+
+## What to look at
+
+All the texts a child hears are in `locale/da-DK/` and `locale/en-US/`:
+
+| Files | What |
+|---|---|
+| `teach_<topic>_<n>.dialog` | What the teacher tells, in order |
+| `q_<topic>_<id>.dialog` | The questions |
+| `step_why_<topic>_<id>.dialog` | The explanation after each question – the actual lesson |
+| `end_<topic>.dialog` | The goodbye of each topic |
+| `concept_<word>.dialog` | Short answers to "what is a …?" asked of the assistant |
+| `part_<part>.dialog`, `role_<role>.dialog` | The names of the body parts and the words under the family pictures |
+
+`engines.py` lists which answer is right for each question.
+
+Questions we have:
+
+1. **The names.** Are "penis, pung, testikler, vulva, skede, numse" the right
+   proper names at this age, alongside "tissemand" and "tissekone"? Should
+   English name children's words too?
+2. **Boys and girls.** The teacher says "many bodies have a penis … most boys
+   do; other bodies have a vulva … most girls do". Is that right for age 4–8?
+3. **Private parts.** "Others may only touch them to keep you clean or well,
+   for example at the doctor's" – is that the right way to say it?
+4. **Where babies come from**, in one sentence: "A baby starts when a tiny egg
+   and a tiny sperm cell meet, and then the baby grows for about nine months
+   in a womb inside a tummy before it is born."
+5. **The pictures**: a neutral figure in swimwear, the private parts named but
+   not drawn. Enough, or should the names be shown on a drawing as in some
+   school books?
+6. **Safe grown-ups**: a teacher, a pedagogue, someone in the family, or mum or
+   dad *if you feel safe with them* – never assuming it is the parents.
+
+What happens if a child tells something serious is not in this skill: it is
+the shared safety layer in ovos-teacher-core (teacher-core#20), which every
+teacher has, and its texts are reviewed there.

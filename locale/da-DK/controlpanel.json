@@ -1,0 +1,13 @@
+{
+ "body.title": "Kropslærer (arbejdsnavn)",
+ "body.intro": "Kroppen, familier og – senere – pubertet, relationer og seksualitet, fortalt sagligt og alderssvarende som i skolen. Læreren spørger aldrig ind til barnets egne oplevelser og gemmer ikke noget personligt – kun hvilke emner der er gennemgået.",
+ "body.not_reviewed": "Kladde: Teksterne er ikke gennemset af fagfolk endnu. Kun til intern test – den kommer ikke i Emkay-butikken før gennemsyn.",
+ "body.status": "Status",
+ "body.max_level": "Slået til for",
+ "body.max_level.hint": "Læreren er slået fra, til du vælger et niveau. Vælg det højeste niveau, der passer til barnets alder. De næste niveauer kommer, når teksterne er gennemset. Sæt en adgangskode på kontrolpanelet, så kun voksne kan ændre det.",
+ "body.max_level.0": "Fra",
+ "body.max_level.1": "Niveau 1 – Min krop (ca. 4–8 år)",
+ "body.practice_count": "Spørgsmål pr. emne",
+ "body.practice_count.hint": "Hvor mange spørgsmål læreren stiller efter at have fortalt.",
+ "body.answer_questions.hint": "Når læreren er slået til: svar på spørgsmål som \"hvad er en livmoder?\" – kun inden for det valgte niveau – og tilbyd at lære mere."
+}
