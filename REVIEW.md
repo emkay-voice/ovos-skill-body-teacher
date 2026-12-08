@@ -22,6 +22,12 @@ changes to that language being reviewed, and this file says by whom and when.
 
 ## What to look at
 
+The easiest way in is the review sheet: every text, level by level, with
+each question's right answer and explanation – [docs/review/da-DK.md](docs/review/da-DK.md)
+in Danish and [docs/review/en-US.md](docs/review/en-US.md) in English. It is
+written from the texts by `tools/review_sheet.py`, and the tests check it is
+up to date.
+
 All the texts a child hears are in `locale/da-DK/` and `locale/en-US/`:
 
 | Files | What |
@@ -33,7 +39,12 @@ All the texts a child hears are in `locale/da-DK/` and `locale/en-US/`:
 | `concept_<word>.dialog` | Short answers to "what is a …?" asked of the assistant |
 | `part_<part>.dialog`, `role_<role>.dialog` | The names of the body parts and the words under the family pictures |
 
+| `facts_*.dialog`, `country_*.dialog` | What is said for the user's country |
+| `ask_*.dialog` | Asking anonymously (level 3) |
+
 `engines.py` lists which answer is right for each question.
+[`countries.json`](countries.json) has the age of consent, advice lines and
+help with images per country, each with a source and the date it was checked.
 
 Questions we have:
 
@@ -52,6 +63,23 @@ Questions we have:
    school books?
 6. **Safe grown-ups**: a teacher, a pedagogue, someone in the family, or mum or
    dad *if you feel safe with them* – never assuming it is the parents.
+
+For levels 2–4:
+
+7. **Puberty**: the ages (about 8–14 for puberty, 10–15 for periods), and
+   "most boys / most girls" alongside "those with a penis / a womb".
+8. **Online and images**: the patterns are described, never actual lines. Is
+   "show it on your own screen, but don't send it on" the right advice for a
+   9–12-year-old who got something unpleasant?
+9. **The law**: "nude pictures of anyone under 18 are illegal to pass on in
+   most countries – even with consent; some countries have exceptions for
+   young people sending pictures of themselves to each other, but they must
+   never be passed on". Denmark has such an exception from 15. Should the
+   teacher say the country's own rule, as it does for the age of consent?
+10. **Sexuality and gender**: is it neutral enough where laws and politics
+    disagree?
+11. **The grown-ups' level**: the age steps, and the advice if a child tells
+    something serious.
 
 What happens if a child tells something serious is not in this skill: it is
 the shared safety layer in ovos-teacher-core (docs/safety.md), which every

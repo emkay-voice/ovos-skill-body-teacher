@@ -1,0 +1,45 @@
+{
+ "_about": "Facts the body teacher says for the user's country (the ISO code from location in mycroft.conf): the age of consent, lines for advice on sex and the body, and where to get help with nude images. Every entry has a source and the date it was checked. Not reviewed by professionals yet (REVIEW.md). A country without an entry gets the general sentences.",
+ "DK": {
+  "age_of_consent": 15,
+  "age_source": "https://theweek.com/uk/92121/ages-of-consent-around-the-world",
+  "advice": [
+   {"name": "Privatsnak", "ages": "10–15", "number": "70202281",
+    "source": "https://www.sundhed.dk/borger/trivsel/boern-og-unge-i-fokus/ung/raadgivning/", "checked": "2026-12-08"},
+   {"name": "Sexlinien", "ages": "15–25", "number": "70202266",
+    "source": "https://www.sundhed.dk/borger/trivsel/boern-og-unge-i-fokus/ung/raadgivning/", "checked": "2026-12-08"}
+  ],
+  "images": [
+   {"name": "SletDet Rådgivningen (Red Barnet)", "number": "29270101",
+    "source": "https://www.kk.dk/borger/udsatte-boern-og-unge/der-er-ogsaa-andre-der-kan-hjaelpe-dig", "checked": "2026-12-08"}
+  ],
+  "checked": "2026-12-08"
+ },
+ "SE": {"age_of_consent": 15, "age_source": "https://fra.europa.eu/en/publication/2017/mapping-minimum-age-requirements/consent-sexual-activity-adult", "checked": "2026-12-08"},
+ "NO": {"age_of_consent": 16, "age_source": "https://theweek.com/uk/92121/ages-of-consent-around-the-world", "checked": "2026-12-08"},
+ "DE": {"age_of_consent": 14, "age_source": "https://fra.europa.eu/en/publication/2017/mapping-minimum-age-requirements/consent-sexual-activity-adult", "checked": "2026-12-08"},
+ "NL": {"age_of_consent": 16, "age_source": "https://theweek.com/uk/92121/ages-of-consent-around-the-world", "checked": "2026-12-08"},
+ "FR": {"age_of_consent": 15, "age_source": "https://theweek.com/uk/92121/ages-of-consent-around-the-world", "checked": "2026-12-08"},
+ "ES": {"age_of_consent": 16, "age_source": "https://theweek.com/uk/92121/ages-of-consent-around-the-world", "checked": "2026-12-08"},
+ "IT": {"age_of_consent": 14, "age_source": "https://fra.europa.eu/en/publication/2017/mapping-minimum-age-requirements/consent-sexual-activity-adult", "checked": "2026-12-08"},
+ "PT": {"age_of_consent": 14, "age_source": "https://fra.europa.eu/en/publication/2017/mapping-minimum-age-requirements/consent-sexual-activity-adult", "checked": "2026-12-08"},
+ "BR": {"age_of_consent": 14, "age_source": "https://www.sbs.com.au/news/what-are-the-ages-of-sexual-consent-around-the-world", "checked": "2026-12-08"},
+ "GB": {
+  "age_of_consent": 16,
+  "age_source": "https://theweek.com/uk/92121/ages-of-consent-around-the-world",
+  "images": [
+   {"name": "Report Remove (Childline and the IWF)", "web": "childline.org.uk/remove",
+    "source": "https://www.childline.org.uk/remove", "checked": "2026-12-08"}
+  ],
+  "checked": "2026-12-08"
+ },
+ "US": {
+  "age_of_consent": [16, 18],
+  "age_source": "https://www.sbs.com.au/news/what-are-the-ages-of-sexual-consent-around-the-world",
+  "images": [
+   {"name": "Take It Down (NCMEC)", "web": "takeitdown.ncmec.org",
+    "source": "https://takeitdown.ncmec.org/", "checked": "2026-12-08"}
+  ],
+  "checked": "2026-12-08"
+ }
+}

@@ -43,6 +43,14 @@
       {
        "value": "1",
        "label": "body.max_level.1"
+      },
+      {
+       "value": "2",
+       "label": "body.max_level.2"
+      },
+      {
+       "value": "3",
+       "label": "body.max_level.3"
       }
      ]
     },

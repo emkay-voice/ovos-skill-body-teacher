@@ -24,17 +24,30 @@ from ovos_teacher_core.skill import TeacherSkill
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import pictures
-from .engines import LEVELS, PARTS, all_engines
+from . import facts, pictures
+from .engines import ADULT, LEVELS, PARTS, all_engines
 from .lesson import BodyLesson, covered_at
 
 #: the words that are a concept of their own, and the topic an example comes from
-CONCEPTS = {"penis": "body_parts", "vulva": "body_parts", "testicles": "body_parts", "navel": "body_parts",
-            "private_parts": "body_parts", "womb": "babies", "foster_family": "families"}
+CONCEPTS = {
+    # level 1
+    "penis": "body_parts", "vulva": "body_parts", "testicles": "body_parts", "navel": "body_parts",
+    "private_parts": "body_parts", "womb": "babies", "foster_family": "families",
+    # level 2
+    "puberty": "puberty", "hormones": "puberty", "wet_dream": "puberty", "period": "periods",
+    "consent": "boundaries", "grooming": "online",
+    # level 3
+    "heterosexual": "identity", "homosexual": "identity", "bisexual": "identity", "asexual": "identity",
+    "transgender": "identity", "nonbinary": "identity", "age_of_consent": "consent", "condom": "protection",
+    "contraception": "protection", "the_pill": "protection", "sti": "protection", "chlamydia": "protection",
+    "sextortion": "images",
+}
 #: teacher-core's intents that are never behind the parent's switch
 ALWAYS = ("safety_help",)
 #: the families' words under the figures
 ROLES = ("mum", "dad", "parent", "grownup", "grandma", "grandpa", "foster_parent", "child")
+#: anonymous questions ("can I ask you something?") are for the oldest
+ASK_FROM_LEVEL = 3
 
 
 class BodyTeacherSkill(TeacherSkill):
@@ -68,6 +81,7 @@ class BodyTeacherSkill(TeacherSkill):
 
     def initialize(self):
         super().initialize()
+        self.register_intent_file("ask.intent", self.handle_ask)      # behind the switch, like the rest
         self.add_event("ovos.teacher.body.status", self.handle_status)
         self.settings_change_callback = self._settings_changed
         self._apply_gate()
@@ -80,7 +94,7 @@ class BodyTeacherSkill(TeacherSkill):
             level = int(self.settings.get("max_level") or 0)
         except (TypeError, ValueError):
             return 0
-        return min(max(level, 0), max(LEVELS))
+        return min(max(level, 0), max(LEVELS))       # the grown-ups' level is not on the ladder
 
     @property
     def active(self) -> bool:
@@ -90,9 +104,23 @@ class BodyTeacherSkill(TeacherSkill):
         return "on" if self.active else "off"
 
     def allowed_topics(self):
+        """The topics of every level up to the parent's choice – and the
+        grown-ups' level, which is on whenever the teacher is."""
         if not self.active:
             return []
-        return [e for level in sorted(LEVELS) if level <= self.max_level for e in LEVELS[level]]
+        return [e for level in sorted(LEVELS) if level <= self.max_level for e in LEVELS[level]] + list(ADULT)
+
+    def country(self):
+        from ovos_teacher_core.safety import country_of
+        try:
+            return country_of(self.location)
+        except Exception:  # noqa: BLE001 – no location: the general sentences
+            return None
+
+    def _lesson_for(self, topics, learner, **kwargs):
+        country = self.country()
+        return BodyLesson(self._teacher(), topics, learner, facts=lambda topic: facts.lines(topic, country),
+                          count=int(self.settings.get("practice_count", self.practice_count)), **kwargs)
 
     def register_intent_file(self, intent_file, handler, *args, **kwargs):
         if handler is None:            # ovos-workshop's own re-enabling
@@ -155,16 +183,18 @@ class BodyTeacherSkill(TeacherSkill):
         topic = self.topic_in(message.data.get("topic") or message.data.get("utterance") or "")
         topics = self.allowed_topics()
         if topic and topic not in topics:
+            # above the level the parent chose
+            self._say("ask_grownup")
             return
         learner = self._learner(ask=False)
         if not topic:
-            # the one gone through longest ago (or never)
-            topic = min(topics, key=lambda e: (covered_at(learner, self.teacher_id, e), topics.index(e)))
+            # the one gone through longest ago (or never) – the grown-ups' only when asked for
+            ladder = [e for e in topics if e not in ADULT]
+            topic = min(ladder, key=lambda e: (covered_at(learner, self.teacher_id, e), ladder.index(e)))
         if not self.can_teach(topic):
             self._say("needs_screen", {"topic": self._teacher().renderer.line("topic_" + topic)})
             return
-        self.run(BodyLesson(self._teacher(), [topic], learner,
-                            count=int(self.settings.get("practice_count", self.practice_count))))
+        self.run(self._lesson_for([topic], learner))
 
     def handle_demo(self, message):
         """"Show me the body teacher's examples": every topic the parent turned
@@ -175,7 +205,9 @@ class BodyTeacherSkill(TeacherSkill):
         topics = [topic] if topic in self.allowed_topics() else self.allowed_topics()
         topics = [t for t in topics if self.can_teach(t)]
         if topics:
-            self.run(BodyLesson(self._teacher(), topics, None, count=99, which="more", demo=True))
+            lesson = self._lesson_for(topics, None, which="more", demo=True)
+            lesson.count = 99
+            self.run(lesson)
 
     # ---- words the teacher explains (also in the common query) ------------------
     def concept(self, utterance):
@@ -191,13 +223,49 @@ class BodyTeacherSkill(TeacherSkill):
     def after_answer(self, data):
         # yes to "shall we learn more about it?": the topic the word belongs to
         if self.active and data.get("engine") in self.allowed_topics():
-            self.run(BodyLesson(self._teacher(), [data["engine"]], self._learner(ask=False),
-                                count=int(self.settings.get("practice_count", self.practice_count))))
+            self.run(self._lesson_for([data["engine"]], self._learner(ask=False)))
+
+    # ---- ask anonymously (level 3) -------------------------------------------
+    def handle_ask(self, message):
+        """"Can I ask you something private?": the question is answered from
+        the teacher's own texts, within the level – and kept nowhere. Anything
+        serious goes to the safety layer first. Below level 3: ask a grown-up."""
+        if not self.active:
+            return
+        if self.max_level < ASK_FROM_LEVEL:
+            self._say("ask_grownup")
+            return
+        r = self._teacher().renderer
+        said = self.get_response(r.line("ask_what")) or ""
+        s = self.safety()
+        kind = s.heard(said)
+        if kind:
+            self.say_safety(kind, s.danger(said))
+            return
+        found = self.concept(said)
+        if found:
+            self._say("concept_" + found[0])
+            return
+        self._say("ask_unknown")
+        for key, data in facts.lines("protection", self.country()):
+            self._say(key, data)
 
     # ---- how values are said and heard ---------------------------------------
     def say_value(self, value, field, lang):
         if field == "part" and value in PARTS:
             return self._teacher_words(lang).line(f"part_{value}")
+        if field == "country" and value:
+            words = self._teacher_words(lang)
+            key = f"country_{str(value).lower()}"
+            return words.line(key) if words.has(key) else str(value)
+        if field == "number" and value:
+            from ovos_teacher_core.safety import said_number
+            return said_number(facts.grouped(str(value)))
+        return None
+
+    def write_value(self, value, field, lang):
+        if field == "number" and value:
+            return facts.grouped(str(value))
         return None
 
     def _teacher_words(self, lang):

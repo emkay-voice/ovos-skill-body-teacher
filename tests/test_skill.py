@@ -91,8 +91,72 @@ def test_a_strange_setting_is_off(skill, value):
 
 
 def test_a_level_above_what_exists_is_the_highest(skill):
-    skill.settings["max_level"] = "4"
-    assert skill.max_level == 1
+    skill.settings["max_level"] = "4"            # the grown-ups' level is not a step on the ladder
+    assert skill.max_level == 3
+
+
+def test_each_level_brings_its_topics_and_the_grownups_always(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "1")
+    assert "puberty" not in skill.allowed_topics() and "adult_talk" in skill.allowed_topics()
+    turn_on(skill, monkeypatch, "2")
+    assert "puberty" in skill.allowed_topics() and "consent" not in skill.allowed_topics()
+    turn_on(skill, monkeypatch, "3")
+    assert {"body_parts", "online", "porn", "adult_talk"} <= set(skill.allowed_topics())
+
+
+def test_a_topic_above_the_level_is_for_a_grownup(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "1")
+    skill.handle_lesson(Message("x", {"utterance": "lær mig om prævention"}))
+    assert text(skill) == "Det er et godt spørgsmål at stille en voksen, du er tryg ved."
+    assert skill.concept("hvad er et kondom") is None
+    assert skill.quick_answer("hvad er et kondom") is None
+
+
+def test_not_asked_for_a_topic_it_never_picks_the_grownups(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "1")
+    skill.answers = ["ja"] * 10
+    for _ in range(5):
+        skill.handle_lesson(Message("x", {"utterance": "lær mig om kroppen"}))
+    assert "Tal med børn om krop" not in text(skill)
+
+
+def test_level_3_tells_the_age_of_consent_where_the_user_lives(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "3")
+    monkeypatch.setattr(BodyTeacherSkill, "location", property(lambda self: {"city": {"state": {"country": {"code": "DK"}}}}))
+    skill.answers = ["ja"] * 8
+    skill.handle_lesson(Message("x", {"utterance": "lær mig om samtykke"}))
+    assert "I Danmark er den seksuelle lavalder 15 år." in text(skill)
+
+
+def test_level_3_says_where_to_get_advice(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "3")
+    monkeypatch.setattr(BodyTeacherSkill, "location", property(lambda self: {"city": {"state": {"country": {"code": "DK"}}}}))
+    skill.answers = ["ja"] * 8
+    skill.handle_lesson(Message("x", {"utterance": "lær mig om prævention"}))
+    assert "Sexlinien" in text(skill) and "7 0, 2 0, 2 2, 6 6" in text(skill)
+
+
+def test_ask_anonymously_is_for_level_3(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "2")
+    skill.handle_ask(Message("x", {}))
+    assert text(skill) == "Det er et godt spørgsmål at stille en voksen, du er tryg ved."
+
+
+def test_ask_anonymously_answers_and_keeps_nothing(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "3")
+    skill.get_response = lambda *a, **k: "hvad er klamydia"
+    skill.handle_ask(Message("x", {}))
+    assert "Klamydia er en almindelig kønssygdom" in text(skill)
+    assert "klamydia" not in json.dumps(skill.progress.data, ensure_ascii=False).lower()
+
+
+def test_ask_anonymously_goes_to_the_safety_layer_first(skill, monkeypatch):
+    turn_on(skill, monkeypatch, "3")
+    skill.get_response = lambda *a, **k: "min kæreste slår mig"
+    shown = []
+    skill.say_safety = lambda kind, danger=False: shown.append(kind)
+    skill.handle_ask(Message("x", {}))
+    assert shown == ["hurt"]
 
 
 # ---- when on -----------------------------------------------------------------------

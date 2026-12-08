@@ -1,0 +1,7 @@
+# images: the first questions, then all of them.
+- id: basic
+  grade: g7
+  params: {set: basic}
+- id: more
+  grade: g9
+  params: {set: more}
