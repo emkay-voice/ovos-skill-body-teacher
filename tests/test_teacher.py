@@ -1,0 +1,101 @@
+"""The engines, the texts and the curriculum, with teacher-core's own checks –
+and the rules the texts must keep."""
+import re
+from pathlib import Path
+
+import pytest
+
+from ovos_teacher_core import curriculum
+from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
+
+from ovos_skill_body_teacher import pictures
+from ovos_skill_body_teacher.engines import LEVELS, PARTS, all_engines
+
+ROOT = Path(__file__).resolve().parents[1]
+LOCALE = ROOT / "locale"
+LANGS = sorted(p.name for p in LOCALE.iterdir() if p.is_dir())
+ENGINES = all_engines()
+curriculum.load(str(ROOT / "curriculum"), ENGINES)   # the levels are in the YAML, as in the skill
+
+
+@pytest.mark.parametrize("engine", ENGINES, ids=lambda e: e.id)
+def test_engine(engine):
+    assert check_engine(engine) == []
+
+
+def test_texts():
+    assert check_dialogs(ENGINES, str(LOCALE), LANGS) == []
+    assert check_locale(str(LOCALE), LANGS) == []
+
+
+def test_curriculum():
+    assert check_curriculum(str(ROOT / "curriculum"), ENGINES) == []
+
+
+def test_every_engine_is_in_a_level():
+    assert sorted(e for topics in LEVELS.values() for e in topics) == sorted(e.id for e in ENGINES)
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_the_same_files_in_every_language(lang):
+    names = {p.name for p in (LOCALE / "en-US").iterdir()}
+    assert {p.name for p in (LOCALE / lang).iterdir()} == names
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_dialog_is_marked_as_not_reviewed(lang):
+    # until people who work with children have read them (REVIEW.md)
+    for f in (LOCALE / lang).glob("*.dialog"):
+        assert f.read_text(encoding="utf-8").startswith("# DRAFT – not reviewed"), f.name
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_question_and_explanation_is_there(lang):
+    d = LOCALE / lang
+    for e in ENGINES:
+        for sid in e.items():
+            p = e.problem_for_item(sid)
+            assert (d / f"q_{p.question}.dialog").is_file()
+            for s in p.steps:
+                assert (d / f"step_{s.key}.dialog").is_file()
+    for part in PARTS:
+        assert (d / f"part_{part}.dialog").is_file() and (d / f"choice_{part}.voc").is_file()
+
+
+#: never ask about the child's own experiences, feelings for someone, or body
+PRYING = {
+    "da-DK": r"\b(har du nogensinde|har nogen|hvem har|hvad skete|hvordan har du det|hvor gør det ondt|"
+             r"er du forelsket|hvem kan du lide)\b",
+    "en-US": r"\b(have you ever|has anyone|who did|what happened|how do you feel|where does it hurt|"
+             r"are you in love|who do you like)\b",
+}
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_no_question_asks_about_the_child_itself(lang):
+    for f in (LOCALE / lang).glob("q_*.dialog"):
+        assert not re.search(PRYING[lang], f.read_text(encoding="utf-8").lower()), f.name
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_never_assumes_the_parents_are_the_safe_grownups(lang):
+    # "mum or dad – if you feel safe with them", never just "tell your parents"
+    for f in (LOCALE / lang).glob("*.dialog"):
+        text = f.read_text(encoding="utf-8").lower()
+        if re.search(r"\b(mor eller far|mum or dad)\b", text):
+            assert re.search(r"(hvis du er tryg ved dem|if you feel safe with them)", text), f.name
+        assert not re.search(r"\b(sig det til dine forældre|tell your parents)\b", text), f.name
+
+
+def test_the_pictures_draw():
+    for drawing in [{"picture": "body", "highlight": p} for p in PARTS] + [
+            {"picture": "hand"}, {"picture": "growing"}] + [
+            e.PICTURES[k] for e in ENGINES if hasattr(e, "PICTURES") for k in e.PICTURES]:
+        out = pictures.svg(drawing, 0, 0, 300, 400, words=lambda role: role)
+        assert out.startswith("<g ") and out.endswith("</g>")
+
+
+def test_the_private_parts_are_named_not_drawn():
+    # the swimwear covers them; the ring shows where, and the words say what
+    body = pictures.svg({"picture": "body", "highlight": "private"}, 0, 0, 400, 520)
+    assert pictures.SWIM in body
