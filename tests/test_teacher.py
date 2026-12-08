@@ -157,3 +157,15 @@ def test_the_review_sheets_are_up_to_date(lang):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     assert (ROOT / "docs" / "review" / f"{lang}.md").read_text(encoding="utf-8") == module.sheet(lang)
+
+
+def test_the_transcript_tells_every_topic():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("transcript", ROOT / "tools" / "transcript.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    text = module.transcript("da-DK", level=1, country="DK")
+    for topic in ("Kroppens dele", "Min krop er min", "Hvor kommer babyer fra", "Familier er forskellige",
+                  "Tal med børn om krop og seksualitet"):
+        assert f"## {topic}" in text
+    assert "Puberteten" not in text                     # level 2 is not in level 1

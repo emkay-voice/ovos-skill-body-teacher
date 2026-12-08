@@ -28,6 +28,14 @@ jobs:
           # PyPI mirror: try again before giving up
           for i in 1 2 3 4 5; do pip install -q -e ".[test]" && break; sleep 60; done
           pytest -q tests
+      - name: Reviewed before release
+        # nothing is released while a text is still a draft (REVIEW.md)
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          drafts=$(grep -rl "^# DRAFT – not reviewed" locale || true)
+          if [ -n "$drafts" ]; then
+            echo "Not reviewed by professionals yet:"; echo "$drafts"; exit 1
+          fi
       - name: Build
         run: |
           pip install -q build

@@ -2,6 +2,22 @@
 
 *Kladde – ikke gennemset af fagfolk. Hvert spørgsmål efterfølges altid af forklaringen, uanset hvad barnet svarer. Læreren spørger aldrig ind til barnets egne oplevelser og gemmer kun, hvilke emner der er gennemgået.*
 
+## Spørgsmål til jer, der gennemser
+
+1. **Navnene.** Er penis, pung, testikler, vulva, skede og numse de rigtige ord i 4–8-årsalderen, ved siden af tissemand og tissekone?
+2. **Drenge og piger.** Læreren siger "mange kroppe har en penis … det har de fleste drenge; andre kroppe har en vulva … det har de fleste piger". Er det rigtigt for 4–8-årige?
+3. **De private dele.** "Andre må kun røre ved dem for at holde dig ren eller rask, for eksempel hos lægen" – er det den rigtige måde at sige det på?
+4. **Hvor kommer babyer fra** i én sætning – se niveau 1.
+5. **Tegningerne.** En neutral figur i badetøj, hvor de private dele bliver nævnt, men ikke tegnet. Er det nok, eller skal navnene stå på en tegning som i nogle skolebøger?
+6. **Trygge voksne.** En lærer, en pædagog, en i familien, eller mor eller far, hvis man er tryg ved dem – læreren går aldrig ud fra, at det er forældrene.
+7. **Puberteten.** Alderen (ca. 8–14 år for puberteten, 10–15 for menstruation), og "de fleste drenge/piger" ved siden af "dem med en penis/livmoder".
+8. **Nettet og billeder.** Mønstrene bliver beskrevet, aldrig konkrete replikker. Er "vis det på din egen skærm, men send det ikke videre" det rigtige råd til en 9–12-årig, der har fået noget ubehageligt?
+9. **Loven.** "Nøgenbilleder af nogen under 18 år er i de fleste lande ulovlige at dele videre – også med samtykke. Nogle lande har undtagelser for unge, der sender billeder af sig selv til hinanden." Danmark har sådan en undtagelse fra 15 år. Skal læreren sige landets egne regler, som den gør med lavalderen?
+10. **Seksualitet og køn.** Er det neutralt nok, hvor love og politik er uenige?
+11. **Voksenniveauet.** Alderstrinene, og rådet hvis et barn fortæller noget alvorligt.
+12. **Rights Teacher.** "Min krop er min", trygge voksne og hemmeligheder findes også i Emkays lærer om børns rettigheder. Skal de to sige det med de samme ord?
+13. **Landefakta.** Er Privatsnak, Sexlinien og SletDet de rigtige steder at henvise til, og for de rigtige aldre?
+
 ## Niveau 1
 
 ### Kroppens dele
