@@ -189,3 +189,13 @@ def test_a_machine_translation_says_so_and_follows_en(lang):
         written = [line for line in (LOCALE / lang / name).read_text(encoding="utf-8").splitlines()
                    if line and not line.startswith("#")]
         assert written == lines, name
+
+
+def test_the_guide_is_up_to_date():
+    # python tools/make_guide.py --pdf after changing a text
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("make_guide", ROOT / "tools" / "make_guide.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    for path, text in module.generated().items():
+        assert (ROOT / "docs" / "guide" / path).read_text(encoding="utf-8") == text, path
