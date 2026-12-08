@@ -8,10 +8,12 @@
  "name": "Kroppslärare (arbetsnamn)",
  "description": "Kroppen, familjer och – senare – pubertet, relationer och sexualitet, förklarat sakligt och åldersanpassat som i skolan. Avstängd tills en förälder slår på den i kontrollpanelen. Utkast: texterna är inte granskade av experter ännu.",
  "examples": [
-  "Lär mig om kroppen",
-  "Låt oss öva på min kropp är min",
-  "Var kommer bebisar ifrån?",
-  "Lär mig om familjer"
+  "Lär mig om kroppen.",
+  "Kan du lära mig gränser och samtycke?",
+  "Förklara kroppens delar en gång till.",
+  "Skoldags!",
+  "Vad ska vi lära oss idag?",
+  "Var kommer bebisar ifrån?"
  ],
  "tags": [
   "emkay",

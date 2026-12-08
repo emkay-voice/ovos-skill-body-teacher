@@ -8,10 +8,12 @@
  "name": "Kroppslærer (arbeidsnavn)",
  "description": "Kroppen, familier og – senere – pubertet, forhold og seksualitet, forklart saklig og alderstilpasset som på skolen. Slått av til en forelder slår den på i kontrollpanelet. Utkast: tekstene er ikke gjennomgått av fagfolk ennå.",
  "examples": [
-  "Lær meg om kroppen",
-  "La oss øve på kroppen min er min",
-  "Hvor kommer babyer fra?",
-  "Lær meg om familier"
+  "Lær meg om kroppen.",
+  "Kan du lære meg grenser og samtykke?",
+  "Forklar kroppens deler en gang til.",
+  "Det er skoletid!",
+  "Hva skal vi lære i dag?",
+  "Hvor kommer babyer fra?"
  ],
  "tags": [
   "emkay",

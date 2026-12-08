@@ -8,10 +8,12 @@
  "name": "Mestre do corpo (nome provisional)",
  "description": "O corpo, as familias e – máis adiante – a puberdade, as relacións e a sexualidade, explicados de forma obxectiva e axeitada á idade, como na escola. Desactivado ata que un pai ou unha nai o active no panel de control. Borrador: os textos aínda non foron revisados por profesionais.",
  "examples": [
-  "Ensíname sobre o corpo",
-  "Imos practicar o meu corpo é meu",
-  "De onde veñen os bebés?",
-  "Ensíname as familias"
+  "Ensíname sobre o corpo.",
+  "Podes ensinarme límites e consentimento?",
+  "Explícame as partes do corpo outra vez.",
+  "É hora da escola!",
+  "Que imos aprender hoxe?",
+  "De onde veñen os bebés?"
  ],
  "tags": [
   "emkay",

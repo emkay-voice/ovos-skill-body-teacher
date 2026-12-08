@@ -8,10 +8,12 @@
  "name": "Körper-Lehrer (Arbeitsname)",
  "description": "Der Körper, Familien und – später – Pubertät, Beziehungen und Sexualität, sachlich und altersgerecht erklärt, wie in der Schule. Aus, bis ein Elternteil ihn im Kontrollzentrum einschaltet. Entwurf: Die Texte sind noch nicht von Fachleuten geprüft.",
  "examples": [
-  "Bring mir etwas über den Körper bei",
-  "Lass uns mein Körper gehört mir üben",
-  "Woher kommen Babys?",
-  "Bring mir etwas über Familien bei"
+  "Bring mir den Körper bei.",
+  "Kannst du mir Grenzen und Einvernehmen beibringen?",
+  "Erklär mir Körperteile noch mal.",
+  "Es ist Schulzeit!",
+  "Was lernen wir heute?",
+  "Woher kommen Babys?"
  ],
  "tags": [
   "emkay",

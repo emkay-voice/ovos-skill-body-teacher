@@ -325,6 +325,7 @@
 "step_why_relationships_help.dialog": "Sí. Parla amb un adult de confiança, o amb una línia d'ajuda. No ho has de portar sol.",
 "step_why_relationships_pressure.dialog": "No. La pressió mai no és amor. Sempre pots dir que no.",
 "step_why_relationships_violence.dialog": "No. La violència i les amenaces mai no estan bé i mai no són culpa teva.",
+"subject.voc": ["sobre el cos", "el cos", "el meu cos"],
 "subject.dialog": "El cos",
 "teach_adult_talk_1.dialog": "Els infants necessiten parlar del cos i la sexualitat amb adults de confiança – a poc a poc, durant tota la infància.",
 "teach_adult_talk_2.dialog": "De 4 a 8 anys: els noms de veritat, el meu cos és meu, i els secrets bons i dolents.",

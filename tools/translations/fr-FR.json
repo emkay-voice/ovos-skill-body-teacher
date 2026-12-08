@@ -471,6 +471,7 @@
 "step_why_relationships_help.dialog": "Oui. Parles-en à un adulte de confiance, ou à une ligne d'écoute. Tu n'as pas à rester seul avec ça.",
 "step_why_relationships_pressure.dialog": "Non. La pression, ce n'est jamais de l'amour. Tu peux toujours dire non.",
 "step_why_relationships_violence.dialog": "Non. La violence et les menaces ne sont jamais acceptables et ne sont jamais ta faute.",
+"subject.voc": ["le corps", "mon corps"],
 "subject.dialog": "Le corps",
 "teach_adult_talk_1.dialog": "Les enfants ont besoin de parler du corps et de la sexualité avec des adultes de confiance – par petits morceaux, tout au long de leur enfance.",
 "teach_adult_talk_2.dialog": "De 4 à 8 ans : les vrais noms, mon corps est à moi, et les bons et les mauvais secrets.",

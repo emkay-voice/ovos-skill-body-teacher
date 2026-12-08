@@ -160,6 +160,7 @@ class BodyTeacherSkill(TeacherSkill):
     def _settings_changed(self, *_):
         self.replace_skills()
         self._apply_gate()
+        self.announce()                    # the teacher pipeline: on or off, and which topics
         self.log.info(f"{self.skill_id}: {self.state()}, level {self.max_level}")
 
     def handle_status(self, message):
@@ -169,6 +170,14 @@ class BodyTeacherSkill(TeacherSkill):
         self.bus.emit(message.response({"items": [{"name": r.line("status_" + state, {"level": self.max_level})}]}))
 
     # ---- everything the teacher does is behind the switch ----------------------
+    def pipeline_open(self) -> bool:
+        """The teacher pipeline sends nothing here while a parent has it switched off."""
+        return self.active
+
+    def announced_engines(self):
+        """Only the topics up to the level the parent chose."""
+        return [e for e in self.allowed_topics() if e in self.engines]
+
     def can_converse(self, message=None) -> bool:
         return self.active and super().can_converse(message)
 

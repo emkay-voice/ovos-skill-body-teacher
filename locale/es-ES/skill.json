@@ -8,10 +8,12 @@
  "name": "Profesor del cuerpo (nombre provisional)",
  "description": "El cuerpo, las familias y – más adelante – la pubertad, las relaciones y la sexualidad, explicados de forma objetiva y adaptada a la edad, como en el colegio. Desactivado hasta que un padre o una madre lo active en el panel de control. Borrador: los textos aún no han sido revisados por profesionales.",
  "examples": [
-  "Enséñame sobre el cuerpo",
-  "Vamos a practicar mi cuerpo es mío",
-  "¿De dónde vienen los bebés?",
-  "Enséñame las familias"
+  "Enséñame sobre el cuerpo.",
+  "¿Me enseñas límites y consentimiento?",
+  "Explícame las partes del cuerpo otra vez.",
+  "¡Es hora de clase!",
+  "¿Qué aprendemos hoy?",
+  "¿De dónde vienen los bebés?"
  ],
  "tags": [
   "emkay",

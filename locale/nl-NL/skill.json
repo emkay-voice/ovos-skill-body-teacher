@@ -8,10 +8,13 @@
  "name": "Lichaamsleraar (werknaam)",
  "description": "Het lichaam, gezinnen en – later – puberteit, relaties en seksualiteit, feitelijk en passend bij de leeftijd uitgelegd zoals op school. Uitgeschakeld tot een ouder hem aanzet in het configuratiescherm. Concept: de teksten zijn nog niet nagekeken door deskundigen.",
  "examples": [
-  "Leer me over het lichaam",
+  "Leer me over het lichaam.",
+  "Kun je me grenzen en toestemming leren?",
+  "Leg de delen van het lichaam nog een keer uit.",
+  "Het is schooltijd!",
+  "Wat gaan we vandaag leren?",
   "Laten we oefenen met mijn lichaam is van mij",
-  "Waar komen baby's vandaan?",
-  "Leer me over gezinnen"
+  "Waar komen baby's vandaan?"
  ],
  "tags": [
   "emkay",

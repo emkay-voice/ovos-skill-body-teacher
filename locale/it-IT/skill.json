@@ -8,10 +8,13 @@
  "name": "Insegnante del corpo (nome provvisorio)",
  "description": "Il corpo, le famiglie e – più avanti – la pubertà, le relazioni e la sessualità, spiegati in modo oggettivo e adatto all'età, come a scuola. Disattivato finché un genitore non lo attiva nel pannello di controllo. Bozza: i testi non sono ancora stati revisionati da professionisti.",
  "examples": [
-  "Insegnami il corpo",
-  "Esercitiamoci su il mio corpo è mio",
-  "Da dove vengono i bambini?",
-  "Insegnami le famiglie"
+  "Insegnami il corpo.",
+  "Mi insegni limiti e consenso?",
+  "Facciamo qualche esercizio delle parti del corpo?",
+  "Spiegami limiti e consenso un'altra volta.",
+  "È ora di scuola!",
+  "Cosa impariamo oggi?",
+  "Da dove vengono i bambini?"
  ],
  "tags": [
   "emkay",

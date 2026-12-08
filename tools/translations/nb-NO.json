@@ -325,6 +325,7 @@
 "step_why_relationships_help.dialog": "Ja. Snakk med en voksen du er trygg på, eller en rådgivning. Du skal ikke være alene med det.",
 "step_why_relationships_pressure.dialog": "Nei. Press er aldri kjærlighet. Du kan alltid si nei.",
 "step_why_relationships_violence.dialog": "Nei. Vold og trusler er aldri i orden og aldri din skyld.",
+"subject.voc": ["om kroppen", "kroppen", "kroppen min", "kropp"],
 "subject.dialog": "Kroppen",
 "teach_adult_talk_1.dialog": "Barn trenger å snakke om kropp og seksualitet med voksne de er trygge på – i små biter, gjennom hele oppveksten.",
 "teach_adult_talk_2.dialog": "Fra 4 til 8 år: de riktige navnene, kroppen min er min, og gode og dårlige hemmeligheter.",

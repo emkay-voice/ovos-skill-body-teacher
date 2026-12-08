@@ -8,10 +8,12 @@
  "name": "Professeur du corps (nom provisoire)",
  "description": "Le corps, les familles et – plus tard – la puberté, les relations et la sexualité, expliqués de façon factuelle et adaptée à l'âge, comme à l'école. Désactivé jusqu'à ce qu'un parent l'active dans le panneau de contrôle. Brouillon : les textes n'ont pas encore été relus par des professionnels.",
  "examples": [
-  "Apprends-moi le corps",
-  "Entraînons-nous sur mon corps est à moi",
-  "D'où viennent les bébés ?",
-  "Apprends-moi les familles"
+  "Apprends-moi le corps.",
+  "Tu peux m'apprendre limites et consentement ?",
+  "Explique-moi encore les parties du corps.",
+  "C'est l'heure de l'école !",
+  "Qu'est-ce qu'on apprend aujourd'hui ?",
+  "D'où viennent les bébés ?"
  ],
  "tags": [
   "emkay",

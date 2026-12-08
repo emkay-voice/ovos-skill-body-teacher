@@ -325,6 +325,7 @@
 "step_why_relationships_help.dialog": "Ja. Sprich mit einem Erwachsenen, bei dem du dich sicher fühlst, oder mit einer Beratung. Du musst damit nicht allein sein.",
 "step_why_relationships_pressure.dialog": "Nein. Druck ist nie Liebe. Du darfst immer nein sagen.",
 "step_why_relationships_violence.dialog": "Nein. Gewalt und Drohungen sind nie in Ordnung und nie deine Schuld.",
+"subject.voc": ["den körper", "der körper", "meinen körper", "körper"],
 "subject.dialog": "Der Körper",
 "teach_adult_talk_1.dialog": "Kinder brauchen Gespräche über Körper und Sexualität mit Erwachsenen, bei denen sie sich sicher fühlen – in kleinen Stücken, während des ganzen Aufwachsens.",
 "teach_adult_talk_2.dialog": "Von 4 bis 8: die richtigen Namen, mein Körper gehört mir, und gute und schlechte Geheimnisse.",

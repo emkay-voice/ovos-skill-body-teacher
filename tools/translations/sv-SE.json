@@ -325,6 +325,7 @@
 "step_why_relationships_help.dialog": "Ja. Prata med en vuxen som du känner dig trygg med, eller en rådgivning. Du behöver inte vara ensam med det.",
 "step_why_relationships_pressure.dialog": "Nej. Press är aldrig kärlek. Du får alltid säga nej.",
 "step_why_relationships_violence.dialog": "Nej. Våld och hot är aldrig okej och aldrig ditt fel.",
+"subject.voc": ["om kroppen", "kroppen", "min kropp", "kropp"],
 "subject.dialog": "Kroppen",
 "teach_adult_talk_1.dialog": "Barn behöver prata om kroppen och sexualitet med vuxna som de känner sig trygga med – i små bitar, under hela uppväxten.",
 "teach_adult_talk_2.dialog": "Från 4 till 8 år: de riktiga namnen, min kropp är min, och bra och dåliga hemligheter.",
