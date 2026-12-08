@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Bedenktijd (seconden)",
+ "teacher.answer_seconds.hint": "Hoe lang de leraar rustig wacht op een antwoord – en af en toe weer luistert – voordat hij het nog eens vraagt. Sommige kinderen denken graag lang na.",
+ "teacher.answer_questions": "Vragen beantwoorden",
+ "teacher.show_board": "Op het scherm schrijven",
+ "teacher.show_board.hint": "Terwijl de leraar praat, staan de opgave en de uitwerking op het scherm – horen en lezen gaan goed samen.",
+ "teacher.demo": "Alle onderwerpen tonen",
+ "body.title": "Lichaamsleraar (werknaam)",
+ "body.intro": "Het lichaam, gezinnen en – later – puberteit, relaties en seksualiteit, feitelijk en passend bij de leeftijd uitgelegd zoals op school. De leraar vraagt nooit naar de eigen ervaringen van het kind en bewaart niets persoonlijks – alleen welke onderwerpen behandeld zijn.",
+ "body.not_reviewed": "Concept: de teksten zijn automatisch vertaald en nog niet nagekeken door deskundigen. Alleen voor interne tests – niet in de Emkay-winkel vóór controle.",
+ "body.status": "Status",
+ "body.max_level": "Ingeschakeld voor",
+ "body.max_level.hint": "De leraar staat uit tot je een niveau kiest. Kies het hoogste niveau dat past bij de leeftijd van het kind – de niveaus eronder doen mee. Het niveau voor volwassenen (hoe je met kinderen over het lichaam en seksualiteit praat) doet mee als de leraar aan staat. Stel een toegangscode in op het configuratiescherm, zodat alleen volwassenen dit kunnen wijzigen.",
+ "body.max_level.0": "Uit",
+ "body.max_level.1": "Niveau 1 – Mijn lichaam (ca. 4–8 jaar)",
+ "body.max_level.2": "Niveau 2 – Je lichaam verandert (ca. 9–12 jaar)",
+ "body.max_level.3": "Niveau 3 – Seksualiteit en relaties (ca. 13–17 jaar)",
+ "body.practice_count": "Vragen per onderwerp",
+ "body.practice_count.hint": "Hoeveel vragen de leraar stelt na het vertellen.",
+ "body.answer_questions.hint": "Als de leraar aan staat: beantwoord vragen als \"wat is een baarmoeder?\" – alleen binnen het gekozen niveau – en bied aan om meer te leren."
+}

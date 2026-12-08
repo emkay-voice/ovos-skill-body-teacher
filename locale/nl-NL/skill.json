@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Lichaamsleraar (werknaam)",
+ "description": "Het lichaam, gezinnen en – later – puberteit, relaties en seksualiteit, feitelijk en passend bij de leeftijd uitgelegd zoals op school. Uitgeschakeld tot een ouder hem aanzet in het configuratiescherm. Concept: de teksten zijn nog niet nagekeken door deskundigen.",
+ "examples": [
+  "Leer me over het lichaam",
+  "Laten we oefenen met mijn lichaam is van mij",
+  "Waar komen baby's vandaan?",
+  "Leer me over gezinnen"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}

@@ -11,13 +11,16 @@ secrets) should agree with what Børns Vilkår or Red Barnet say.
 ## How a text is marked
 
 - Every dialog file starts with
-  `# DRAFT – not reviewed by professionals yet (see REVIEW.md)`. The test
+  `# DRAFT – not reviewed by professionals yet (see REVIEW.md)`, or in the
+  machine-translated languages `# DRAFT – machine translated, not reviewed by
+  professionals yet (see REVIEW.md)`. The test
   `test_every_dialog_is_marked_as_not_reviewed` checks it.
 - The board says "Draft – not reviewed by professionals. For testing only."
   on every picture.
 - The control panel and the README say so too.
-- Nothing can be released while a text is a draft: pushing a version tag
-  fails in the workflow ("Reviewed before release").
+- No final release while a text is a draft: pushing a version tag fails in
+  the workflow ("Reviewed before release"). Alpha, beta and rc tags
+  (v0.1.0a1) are let through, so it can be installed and tried.
 
 When a language has been reviewed, the line comes off its dialogs, the test
 changes to that language being reviewed, and this file says by whom and when.
@@ -40,7 +43,6 @@ All the texts a child hears are in `locale/da-DK/` and `locale/en-US/`:
 | `end_<topic>.dialog` | The goodbye of each topic |
 | `concept_<word>.dialog` | Short answers to "what is a …?" asked of the assistant |
 | `part_<part>.dialog`, `role_<role>.dialog` | The names of the body parts and the words under the family pictures |
-
 | `facts_*.dialog`, `country_*.dialog` | What is said for the user's country |
 | `ask_*.dialog` | Asking anonymously (level 3) |
 
@@ -54,6 +56,10 @@ the facts for a country – run `python tools/transcript.py --topic consent
 
 The questions I have for the reviewers are at the top of the review sheet,
 in Danish and English (`QUESTIONS` in `tools/review_sheet.py`).
+
+Please review Danish and English. The other languages are machine translated
+from English and will be translated again once the English texts have been
+corrected – a reviewer for one of them is welcome, but it is best done after.
 
 What happens if a child tells something serious is not in this skill: it is
 the shared safety layer in ovos-teacher-core (docs/safety.md), which every

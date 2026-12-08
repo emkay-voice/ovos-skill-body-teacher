@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Tempo para pensar (segundos)",
+ "teacher.answer_seconds.hint": "Quanto tempo o professor espera em silêncio por uma resposta, voltando a ouvir de vez em quando, antes de perguntar de novo. Algumas crianças gostam de pensar bastante.",
+ "teacher.answer_questions": "Responder perguntas",
+ "teacher.show_board": "Escrever na tela",
+ "teacher.show_board.hint": "Enquanto o professor fala, o exercício e a resolução aparecem escritos na tela: ouvir e ler combinam bem.",
+ "teacher.demo": "Mostrar todos os temas",
+ "body.title": "Professor do corpo (nome provisório)",
+ "body.intro": "O corpo, as famílias e – mais tarde – a puberdade, os relacionamentos e a sexualidade, explicados de forma objetiva e adequada à idade, como na escola. O professor nunca pergunta sobre as experiências da criança e não guarda nada pessoal – só quais temas já foram vistos.",
+ "body.not_reviewed": "Rascunho: os textos foram traduzidos automaticamente e ainda não foram revisados por profissionais. Só para testes internos – fora da loja Emkay até a revisão.",
+ "body.status": "Status",
+ "body.max_level": "Ligado para",
+ "body.max_level.hint": "O professor fica desligado até você escolher um nível. Escolha o nível mais alto adequado à idade da criança – os níveis abaixo estão incluídos. O nível para adultos (como conversar com as crianças sobre o corpo e a sexualidade) está incluído quando o professor está ligado. Coloque um código de acesso no painel de controle, para que só adultos possam mudar isso.",
+ "body.max_level.0": "Desligado",
+ "body.max_level.1": "Nível 1 – Meu corpo (aprox. 4–8 anos)",
+ "body.max_level.2": "Nível 2 – O corpo muda (aprox. 9–12 anos)",
+ "body.max_level.3": "Nível 3 – Sexualidade e relacionamentos (aprox. 13–17 anos)",
+ "body.practice_count": "Perguntas por tema",
+ "body.practice_count.hint": "Quantas perguntas o professor faz depois de explicar.",
+ "body.answer_questions.hint": "Quando o professor está ligado: responder perguntas como “o que é um útero?” – só dentro do nível escolhido – e oferecer para aprender mais."
+}

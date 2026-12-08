@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Temps per pensar (segons)",
+ "teacher.answer_seconds.hint": "Quant temps espera el mestre en silenci una resposta, tornant a escoltar de tant en tant, abans de tornar a preguntar. A alguns infants els agrada pensar-hi molt.",
+ "teacher.answer_questions": "Respondre preguntes",
+ "teacher.show_board": "Escriure a la pantalla",
+ "teacher.show_board.hint": "Mentre el mestre parla, l'exercici i el procediment s'escriuen a la pantalla: escoltar i llegir van bé junts.",
+ "teacher.demo": "Mostrar tots els temes",
+ "body.title": "Professor del cos (nom provisional)",
+ "body.intro": "El cos, les famílies i – més endavant – la pubertat, les relacions i la sexualitat, explicats de manera objectiva i adaptada a l'edat, com a l'escola. El professor mai no pregunta per les experiències de l'infant i no guarda res personal – només quins temes s'han vist.",
+ "body.not_reviewed": "Esborrany: els textos s'han traduït automàticament i encara no els han revisat professionals. Només per a proves internes – no a la botiga d'Emkay abans de la revisió.",
+ "body.status": "Estat",
+ "body.max_level": "Activat per a",
+ "body.max_level.hint": "El professor està desactivat fins que triïs un nivell. Tria el nivell més alt adequat a l'edat de l'infant – els nivells inferiors hi són inclosos. El nivell per a adults (com parlar amb els infants del cos i la sexualitat) hi és inclòs quan el professor està activat. Posa un codi d'accés al tauler de control perquè només els adults el puguin canviar.",
+ "body.max_level.0": "Desactivat",
+ "body.max_level.1": "Nivell 1 – El meu cos (aprox. 4–8 anys)",
+ "body.max_level.2": "Nivell 2 – El cos canvia (aprox. 9–12 anys)",
+ "body.max_level.3": "Nivell 3 – Sexualitat i relacions (aprox. 13–17 anys)",
+ "body.practice_count": "Preguntes per tema",
+ "body.practice_count.hint": "Quantes preguntes fa el professor després d'explicar.",
+ "body.answer_questions.hint": "Quan el professor està activat: respondre preguntes com «què és un úter?» – només dins del nivell triat – i oferir aprendre'n més."
+}

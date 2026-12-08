@@ -29,10 +29,17 @@ jobs:
           for i in 1 2 3 4 5; do pip install -q -e ".[test]" && break; sleep 60; done
           pytest -q tests
       - name: Reviewed before release
-        # nothing is released while a text is still a draft (REVIEW.md)
+        # no final release while a text is still a draft (REVIEW.md); alpha,
+        # beta and rc tags (v0.1.0a1) may go out so it can be installed and
+        # tried – the drafts say so on the board and in the control panel
         if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          TAG: ${{ github.ref_name }}
         run: |
-          drafts=$(grep -rl "^# DRAFT – not reviewed" locale || true)
+          if [[ "$TAG" =~ (a|b|rc)[0-9]+$ ]]; then
+            echo "$TAG is a pre-release: drafts allowed"; exit 0
+          fi
+          drafts=$(grep -rl "^# DRAFT" locale || true)
           if [ -n "$drafts" ]; then
             echo "Not reviewed by professionals yet:"; echo "$drafts"; exit 1
           fi

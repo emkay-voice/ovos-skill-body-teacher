@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor do corpo (nome provisório)",
+ "description": "O corpo, as famílias e – mais tarde – a puberdade, os relacionamentos e a sexualidade, explicados de forma objetiva e adequada à idade, como na escola. Desligado até um responsável ligá-lo no painel de controle. Rascunho: os textos ainda não foram revisados por profissionais.",
+ "examples": [
+  "Me ensina sobre o corpo",
+  "Vamos praticar meu corpo é meu",
+  "De onde vêm os bebês?",
+  "Me ensina as famílias"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}
