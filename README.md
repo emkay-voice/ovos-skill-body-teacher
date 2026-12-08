@@ -25,6 +25,10 @@ the shared library behind Emkay's teachers.
 
 [![Build](https://github.com/emkay-voice/ovos-skill-body-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-body-teacher/actions/workflows/publish.yml)
 
+## A guide for parents and teachers
+
+[The guide](docs/guide/README.md) ([PDF](docs/guide/emkay-body-teacher-guide.pdf)) covers turning it on and choosing a level, how a lesson goes, a lesson word for word, the safety layer, and talking with your child yourself. It also has every topic with its board, what the teacher tells, every question, the answer and the explanation, plus the words it explains and the facts per country. Most of it is generated from the teacher itself (`tools/make_guide.py`), and it is a draft like the texts.
+
 ## Install
 
 ```
