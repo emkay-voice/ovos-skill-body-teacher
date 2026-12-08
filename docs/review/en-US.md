@@ -2,6 +2,22 @@
 
 *Draft – not reviewed by professionals. Every question is always followed by the explanation, whatever the child answers. The teacher never asks about the child's own experiences and keeps only which topics have been gone through.*
 
+## Questions for the reviewers
+
+1. **The names.** Are penis, scrotum, testicles, vulva, vagina and bottom the right words at age 4–8? Should English name children's own words too, as Danish does?
+2. **Boys and girls.** The teacher says "many bodies have a penis … most boys do; other bodies have a vulva … most girls do". Is that right for 4–8-year-olds?
+3. **Private parts.** "Others may only touch them to keep you clean or well, for example at the doctor's" – is that the right way to say it?
+4. **Where babies come from**, in one sentence – see level 1.
+5. **The pictures.** A neutral figure in swimwear, the private parts named but not drawn. Enough, or should the names be shown on a drawing as in some school books?
+6. **Safe grown-ups.** A teacher, a pedagogue, someone in the family, or mum or dad if you feel safe with them – the teacher never assumes it is the parents.
+7. **Puberty.** The ages (about 8–14 for puberty, 10–15 for periods), and "most boys/girls" alongside "those with a penis/a womb".
+8. **Online and images.** The patterns are described, never actual lines. Is "show it on your own screen, but don't send it on" the right advice for a 9–12-year-old who got something unpleasant?
+9. **The law.** "In most countries, nude pictures of anyone under 18 are illegal to pass on – even with consent. Some countries have exceptions for young people sending pictures of themselves to each other." Denmark has such an exception from 15. Should the teacher say the country's own rule, as it does for the age of consent?
+10. **Sexuality and gender.** Is it neutral enough where laws and politics disagree?
+11. **The grown-ups' level.** The age steps, and the advice if a child tells something serious.
+12. **Rights Teacher.** "My body is mine", safe grown-ups and secrets are also in Emkay's children's rights teacher. Should the two say it in the same words?
+13. **Country facts.** Are Privatsnak, Sexlinien and SletDet (Denmark), Report Remove (UK) and Take It Down (US) the right places to point to, and for the right ages?
+
 ## Level 1
 
 ### Body parts

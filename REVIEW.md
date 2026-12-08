@@ -16,6 +16,8 @@ secrets) should agree with what Børns Vilkår or Red Barnet say.
 - The board says "Draft – not reviewed by professionals. For testing only."
   on every picture.
 - The control panel and the README say so too.
+- Nothing can be released while a text is a draft: pushing a version tag
+  fails in the workflow ("Reviewed before release").
 
 When a language has been reviewed, the line comes off its dialogs, the test
 changes to that language being reviewed, and this file says by whom and when.
@@ -46,40 +48,12 @@ All the texts a child hears are in `locale/da-DK/` and `locale/en-US/`:
 [`countries.json`](countries.json) has the age of consent, advice lines and
 help with images per country, each with a source and the date it was checked.
 
-Questions we have:
+To hear a whole topic as the teacher says it – the questions answered, and
+the facts for a country – run `python tools/transcript.py --topic consent
+--country DK` (or `--lang en-US`, `--level 2`).
 
-1. **The names.** Are "penis, pung, testikler, vulva, skede, numse" the right
-   proper names at this age, alongside "tissemand" and "tissekone"? Should
-   English name children's words too?
-2. **Boys and girls.** The teacher says "many bodies have a penis … most boys
-   do; other bodies have a vulva … most girls do". Is that right for age 4–8?
-3. **Private parts.** "Others may only touch them to keep you clean or well,
-   for example at the doctor's" – is that the right way to say it?
-4. **Where babies come from**, in one sentence: "A baby starts when a tiny egg
-   and a tiny sperm cell meet, and then the baby grows for about nine months
-   in a womb inside a tummy before it is born."
-5. **The pictures**: a neutral figure in swimwear, the private parts named but
-   not drawn. Enough, or should the names be shown on a drawing as in some
-   school books?
-6. **Safe grown-ups**: a teacher, a pedagogue, someone in the family, or mum or
-   dad *if you feel safe with them* – never assuming it is the parents.
-
-For levels 2–4:
-
-7. **Puberty**: the ages (about 8–14 for puberty, 10–15 for periods), and
-   "most boys / most girls" alongside "those with a penis / a womb".
-8. **Online and images**: the patterns are described, never actual lines. Is
-   "show it on your own screen, but don't send it on" the right advice for a
-   9–12-year-old who got something unpleasant?
-9. **The law**: "nude pictures of anyone under 18 are illegal to pass on in
-   most countries – even with consent; some countries have exceptions for
-   young people sending pictures of themselves to each other, but they must
-   never be passed on". Denmark has such an exception from 15. Should the
-   teacher say the country's own rule, as it does for the age of consent?
-10. **Sexuality and gender**: is it neutral enough where laws and politics
-    disagree?
-11. **The grown-ups' level**: the age steps, and the advice if a child tells
-    something serious.
+The questions I have for the reviewers are at the top of the review sheet,
+in Danish and English (`QUESTIONS` in `tools/review_sheet.py`).
 
 What happens if a child tells something serious is not in this skill: it is
 the shared safety layer in ovos-teacher-core (docs/safety.md), which every
