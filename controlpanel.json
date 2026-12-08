@@ -1,0 +1,99 @@
+{
+ "controlpanel": 1,
+ "id": "body-teacher",
+ "title": "body.title",
+ "group": "everyday",
+ "order": 66,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.body.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "body.intro"
+  },
+  {
+   "type": "text",
+   "text": "body.not_reviewed"
+  },
+  {
+   "type": "list",
+   "query": "ovos.teacher.body.status",
+   "key": "name",
+   "title": "{name}",
+   "heading": "body.status",
+   "refresh": 10
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "max_level",
+     "label": "body.max_level",
+     "hint": "body.max_level.hint",
+     "type": "select",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "body.max_level.0"
+      },
+      {
+       "value": "1",
+       "label": "body.max_level.1"
+      }
+     ]
+    },
+    {
+     "name": "practice_count",
+     "label": "body.practice_count",
+     "hint": "body.practice_count.hint",
+     "type": "number",
+     "default": 4,
+     "min": 2,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "name": "answer_seconds",
+     "label": "teacher.answer_seconds",
+     "hint": "teacher.answer_seconds.hint",
+     "type": "number",
+     "default": 60,
+     "min": 20,
+     "max": 300,
+     "step": 10
+    },
+    {
+     "name": "answer_questions",
+     "label": "teacher.answer_questions",
+     "hint": "body.answer_questions.hint",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "show_board",
+     "label": "teacher.show_board",
+     "hint": "teacher.show_board.hint",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  },
+  {
+   "type": "actions",
+   "actions": [
+    {
+     "label": "teacher.demo",
+     "send": "ovos.teacher.body.demo"
+    },
+    {
+     "label": "common.stop",
+     "send": "ovos.teacher.body.stop"
+    }
+   ]
+  }
+ ]
+}

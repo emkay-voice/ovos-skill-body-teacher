@@ -1,0 +1,24 @@
+# Level 1, "My body" (about age 4–8): our own reading of what the youngest can
+# learn about the body, boundaries and families – after the WHO Regional
+# Office for Europe's Standards for Sexuality Education in Europe (age 4–6 and
+# 6–9) and UNESCO's International technical guidance on sexuality education,
+# and in the spirit of the Danish "sundheds- og seksualundervisning og
+# familiekundskab". Not reviewed by professionals yet (REVIEW.md).
+p4:
+- goal: body_names
+  practise: [body_parts/basic]
+- goal: my_body_is_mine
+  practise: [my_body/basic]
+- goal: families_differ
+  practise: [families/basic]
+k:
+- goal: where_babies_come_from
+  practise: [babies/basic]
+g1:
+- goal: body_names_more
+  practise: [body_parts/more]
+- goal: safe_grownups
+  practise: [my_body/more]
+g2:
+- goal: families_more
+  practise: [families/more, babies/more]

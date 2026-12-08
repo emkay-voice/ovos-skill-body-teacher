@@ -1,0 +1,7 @@
+# families: the first questions for the youngest, then all of them.
+- id: basic
+  grade: p4
+  params: {set: basic}
+- id: more
+  grade: g1
+  params: {set: more}

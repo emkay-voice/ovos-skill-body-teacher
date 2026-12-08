@@ -1,0 +1,13 @@
+{
+ "body.title": "Body Teacher (working name)",
+ "body.intro": "The body, families and – later – puberty, relationships and sexuality, taught factually and right for the child's age, as at school. The teacher never asks about the child's own experiences and keeps nothing personal – only which topics have been gone through.",
+ "body.not_reviewed": "Draft: none of the texts have been reviewed by professionals yet. For internal testing only – it won't be in the Emkay store until they have.",
+ "body.status": "Status",
+ "body.max_level": "Turned on for",
+ "body.max_level.hint": "The teacher is off until you choose a level. Choose the highest level that fits the child's age. The next levels come once the texts have been reviewed. Set an access code on the control panel so only grown-ups can change it.",
+ "body.max_level.0": "Off",
+ "body.max_level.1": "Level 1 – My body (about 4–8)",
+ "body.practice_count": "Questions per topic",
+ "body.practice_count.hint": "How many questions the teacher asks after telling.",
+ "body.answer_questions.hint": "When the teacher is on: answer questions like \"what is a womb?\" – only within the chosen level – and offer to learn more."
+}

@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Body Teacher (working name)",
+ "description": "The body, families and – later – puberty, relationships and sexuality, taught factually and right for the child's age, as at school. Off until a parent turns it on in the control panel. Draft: the texts are not reviewed by professionals yet.",
+ "examples": [
+  "Teach me about the body",
+  "Let's practise my body is mine",
+  "Where do babies come from?",
+  "Teach me about families"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}
