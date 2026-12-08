@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Tempo para pensar (segundos)",
+ "teacher.answer_seconds.hint": "Quanto tempo o professor espera em silêncio por uma resposta, voltando a ouvir de vez em quando, antes de perguntar outra vez. Algumas crianças gostam de pensar muito.",
+ "teacher.answer_questions": "Responder a perguntas",
+ "teacher.show_board": "Escrever no ecrã",
+ "teacher.show_board.hint": "Enquanto o professor fala, o exercício e a resolução são escritos no ecrã: ouvir e ler combinam bem.",
+ "teacher.demo": "Mostrar todos os temas",
+ "body.title": "Professor do corpo (nome provisório)",
+ "body.intro": "O corpo, as famílias e – mais tarde – a puberdade, as relações e a sexualidade, explicados de forma factual e adequada à idade, como na escola. O professor nunca pergunta pelas experiências da criança e não guarda nada pessoal – só que temas já foram vistos.",
+ "body.not_reviewed": "Rascunho: os textos foram traduzidos automaticamente e ainda não foram revistos por profissionais. Só para testes internos – não está na loja Emkay antes da revisão.",
+ "body.status": "Estado",
+ "body.max_level": "Ligado para",
+ "body.max_level.hint": "O professor está desligado até escolher um nível. Escolha o nível mais alto adequado à idade da criança – os níveis abaixo estão incluídos. O nível para adultos (como falar com as crianças sobre o corpo e a sexualidade) está incluído quando o professor está ligado. Ponha um código de acesso no painel de controlo, para que só adultos o possam alterar.",
+ "body.max_level.0": "Desligado",
+ "body.max_level.1": "Nível 1 – O meu corpo (aprox. 4–8 anos)",
+ "body.max_level.2": "Nível 2 – O corpo muda (aprox. 9–12 anos)",
+ "body.max_level.3": "Nível 3 – Sexualidade e relações (aprox. 13–17 anos)",
+ "body.practice_count": "Perguntas por tema",
+ "body.practice_count.hint": "Quantas perguntas o professor faz depois de explicar.",
+ "body.answer_questions.hint": "Quando o professor está ligado: responder a perguntas como «o que é um útero?» – só dentro do nível escolhido – e propor aprender mais."
+}

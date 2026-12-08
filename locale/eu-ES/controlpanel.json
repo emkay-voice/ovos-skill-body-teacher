@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "teacher.answer_seconds.hint": "Irakasleak zenbat denbora itxaroten duen isilik erantzun baten zain, noizean behin berriro entzunez, berriro galdetu aurretik. Haur batzuei asko pentsatzea gustatzen zaie.",
+ "teacher.answer_questions": "Galderei erantzun",
+ "teacher.show_board": "Pantailan idatzi",
+ "teacher.show_board.hint": "Irakasleak hitz egiten duen bitartean, ariketa eta prozesua pantailan idazten dira: entzutea eta irakurtzea ondo doaz elkarrekin.",
+ "teacher.demo": "Gai guztiak erakutsi",
+ "body.title": "Gorputz-irakaslea (behin-behineko izena)",
+ "body.intro": "Gorputza, familiak eta – geroago – nerabezaroa, harremanak eta sexualitatea, modu objektiboan eta adinari egokituta azalduta, eskolan bezala. Irakasleak ez dio inoiz haurrari bere esperientziei buruz galdetzen eta ez du ezer pertsonalik gordetzen – zein gai landu diren bakarrik.",
+ "body.not_reviewed": "Zirriborroa: testuak automatikoki itzuli dira eta profesionalek oraindik ez dituzte berrikusi. Barne-probetarako bakarrik – ez Emkay dendan berrikusi arte.",
+ "body.status": "Egoera",
+ "body.max_level": "Aktibatuta honentzat",
+ "body.max_level.hint": "Irakaslea desaktibatuta dago maila bat aukeratu arte. Aukeratu haurraren adinera egokitzen den mailarik altuena – beheko mailak barne daude. Helduentzako maila (haurrekin gorputzari eta sexualitateari buruz nola hitz egin) barne dago irakaslea aktibatuta dagoenean. Jarri sarbide-kode bat kontrol-panelean, helduek bakarrik alda dezaten.",
+ "body.max_level.0": "Desaktibatuta",
+ "body.max_level.1": "1. maila – Nire gorputza (4–8 urte inguru)",
+ "body.max_level.2": "2. maila – Gorputza aldatzen da (9–12 urte inguru)",
+ "body.max_level.3": "3. maila – Sexualitatea eta harremanak (13–17 urte inguru)",
+ "body.practice_count": "Galderak gai bakoitzeko",
+ "body.practice_count.hint": "Irakasleak azaldu ondoren zenbat galdera egiten dituen.",
+ "body.answer_questions.hint": "Irakaslea aktibatuta dagoenean: erantzun «zer da umetokia?» bezalako galderei – aukeratutako mailaren barruan bakarrik – eta eskaini gehiago ikastea."
+}

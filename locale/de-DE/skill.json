@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Körper-Lehrer (Arbeitsname)",
+ "description": "Der Körper, Familien und – später – Pubertät, Beziehungen und Sexualität, sachlich und altersgerecht erklärt, wie in der Schule. Aus, bis ein Elternteil ihn im Kontrollzentrum einschaltet. Entwurf: Die Texte sind noch nicht von Fachleuten geprüft.",
+ "examples": [
+  "Bring mir etwas über den Körper bei",
+  "Lass uns mein Körper gehört mir üben",
+  "Woher kommen Babys?",
+  "Bring mir etwas über Familien bei"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}

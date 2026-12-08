@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Tenketid (sekunder)",
+ "teacher.answer_seconds.hint": "Hvor lenge læreren venter stille på et svar – og lytter igjen nå og da – før den spør igjen. Noen barn liker å tenke lenge.",
+ "teacher.answer_questions": "Svar på spørsmål",
+ "teacher.show_board": "Skriv på skjermen",
+ "teacher.show_board.hint": "Mens læreren snakker, står oppgaven og utregningen på skjermen – å høre og lese passer godt sammen.",
+ "teacher.demo": "Vis alle emner",
+ "body.title": "Kroppslærer (arbeidsnavn)",
+ "body.intro": "Kroppen, familier og – senere – pubertet, forhold og seksualitet, forklart saklig og alderstilpasset som på skolen. Læreren spør aldri om barnets egne opplevelser og lagrer ikke noe personlig – bare hvilke emner som er gjennomgått.",
+ "body.not_reviewed": "Utkast: tekstene er maskinoversatt og ikke gjennomgått av fagfolk ennå. Bare for intern testing – ikke i Emkay-butikken før gjennomgang.",
+ "body.status": "Status",
+ "body.max_level": "Slått på for",
+ "body.max_level.hint": "Læreren er slått av til du velger et nivå. Velg det høyeste nivået som passer barnets alder – nivåene under er med. Voksennivået (hvordan man snakker med barn om kropp og seksualitet) er med når læreren er slått på. Sett en tilgangskode på kontrollpanelet, så bare voksne kan endre det.",
+ "body.max_level.0": "Av",
+ "body.max_level.1": "Nivå 1 – Kroppen min (ca. 4–8 år)",
+ "body.max_level.2": "Nivå 2 – Kroppen forandrer seg (ca. 9–12 år)",
+ "body.max_level.3": "Nivå 3 – Seksualitet og forhold (ca. 13–17 år)",
+ "body.practice_count": "Spørsmål per emne",
+ "body.practice_count.hint": "Hvor mange spørsmål læreren stiller etter å ha fortalt.",
+ "body.answer_questions.hint": "Når læreren er slått på: svar på spørsmål som \"hva er en livmor?\" – bare innenfor det valgte nivået – og tilby å lære mer."
+}

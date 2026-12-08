@@ -14,6 +14,8 @@ from ovos_skill_body_teacher.engines import ADULT, LEVELS, PARTS, all_engines
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE = ROOT / "locale"
 LANGS = sorted(p.name for p in LOCALE.iterdir() if p.is_dir())
+#: written by hand; the others are machine translated from en-US with tools/translations.py
+HANDWRITTEN = ["da-DK", "en-US"]
 ENGINES = all_engines()
 curriculum.load(str(ROOT / "curriculum"), ENGINES)   # the levels are in the YAML, as in the skill
 
@@ -53,7 +55,7 @@ def test_the_same_files_in_every_language(lang):
 def test_every_dialog_is_marked_as_not_reviewed(lang):
     # until people who work with children have read them (REVIEW.md)
     for f in (LOCALE / lang).glob("*.dialog"):
-        assert f.read_text(encoding="utf-8").startswith("# DRAFT – not reviewed"), f.name
+        assert f.read_text(encoding="utf-8").startswith("# DRAFT"), f.name
 
 
 @pytest.mark.parametrize("lang", LANGS)
@@ -78,7 +80,7 @@ PRYING = {
 }
 
 
-@pytest.mark.parametrize("lang", LANGS)
+@pytest.mark.parametrize("lang", HANDWRITTEN)
 def test_no_question_asks_about_the_child_itself(lang):
     for f in (LOCALE / lang).glob("q_*.dialog"):
         assert not re.search(PRYING[lang], f.read_text(encoding="utf-8").lower()), f.name
@@ -149,7 +151,7 @@ def test_every_label_on_the_control_panel_has_a_text(lang):
     assert sorted(used - set(texts)) == []
 
 
-@pytest.mark.parametrize("lang", LANGS)
+@pytest.mark.parametrize("lang", HANDWRITTEN)
 def test_the_review_sheets_are_up_to_date(lang):
     # python tools/review_sheet.py after changing a text
     import importlib.util
@@ -169,3 +171,21 @@ def test_the_transcript_tells_every_topic():
                   "Tal med børn om krop og seksualitet"):
         assert f"## {topic}" in text
     assert "Puberteten" not in text                     # level 2 is not in level 1
+
+
+@pytest.mark.parametrize("lang", sorted(set(LANGS) - set(HANDWRITTEN)))
+def test_a_machine_translation_says_so_and_follows_en(lang):
+    # python tools/translations.py after changing tools/translations/<lang>.json
+    import json
+    source = json.loads((ROOT / "tools" / "translations" / f"{lang}.json").read_text(encoding="utf-8"))
+    for f in (LOCALE / lang).glob("*.dialog"):
+        assert f.read_text(encoding="utf-8").startswith("# DRAFT – machine translated"), f.name
+    keys = {k for k in source if not k.startswith("_")}
+    assert keys == {f.name for f in (LOCALE / "en-US").iterdir() if f.name not in ("skill.json", "controlpanel.json")}
+    for name, text in source.items():
+        if name.startswith("_"):
+            continue
+        lines = [text] if isinstance(text, str) else text
+        written = [line for line in (LOCALE / lang / name).read_text(encoding="utf-8").splitlines()
+                   if line and not line.startswith("#")]
+        assert written == lines, name

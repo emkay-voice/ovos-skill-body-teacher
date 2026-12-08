@@ -7,6 +7,10 @@
 > by people who work with children yet ([REVIEW.md](REVIEW.md)). It won't go in
 > the Emkay store until they have.
 
+> **Alpha release.** 0.1.0a1 is on PyPI so it can be installed and tried. It is
+> a pre-release: there will be no final release until the texts have been
+> reviewed – the workflow refuses one while any text is still marked as a draft.
+
 A calm, factual teacher of the body, boundaries and families – and later
 puberty, relationships and sexuality – right for the child's age, as at
 school. In Denmark this is a compulsory subject in the folkeskole
@@ -20,6 +24,15 @@ It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-c
 the shared library behind Emkay's teachers.
 
 [![Build](https://github.com/emkay-voice/ovos-skill-body-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-body-teacher/actions/workflows/publish.yml)
+
+## Install
+
+```
+pip install --pre ovos-skill-body-teacher
+```
+
+or a fixed version: `pip install ovos-skill-body-teacher==0.1.0a1`. Restart
+OVOS, then turn it on in the control panel (below) – it does nothing until you do.
 
 ## Off until a parent turns it on
 
@@ -138,8 +151,16 @@ are a draft.
 
 ## Languages
 
-Danish and English, written by hand. The other Emkay languages come after
-review – translating texts that may still change would be wasted work.
+Danish and English are written by hand. The other Emkay languages – German,
+Swedish, Norwegian, Dutch, French, Spanish, Italian, Portuguese (Portugal and
+Brazil), Catalan, Galician and Basque – are **machine translated** from the
+English texts, so the teacher can be tried in them. They are drafts on top of
+drafts: every one of their files says "machine translated, not reviewed", and
+they will be translated again from the reviewed texts.
+
+The translations live in `tools/translations/<lang>.json`, one text per file;
+`python tools/translations.py` writes `locale/<lang>/` from them, and the tests
+check that they follow the English files.
 
 ## Category
 **Education**

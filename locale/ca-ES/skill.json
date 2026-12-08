@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor del cos (nom provisional)",
+ "description": "El cos, les famílies i – més endavant – la pubertat, les relacions i la sexualitat, explicats de manera objectiva i adaptada a l'edat, com a l'escola. Desactivat fins que un pare o una mare l'activa al tauler de control. Esborrany: els textos encara no els han revisat professionals.",
+ "examples": [
+  "Ensenya'm sobre el cos",
+  "Practiquem el meu cos és meu",
+  "D'on venen els nadons?",
+  "Ensenya'm les famílies"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}

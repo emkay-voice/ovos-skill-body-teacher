@@ -1,0 +1,21 @@
+{
+ "teacher.answer_seconds": "Tempo per pensare (secondi)",
+ "teacher.answer_seconds.hint": "Quanto aspetta in silenzio l'insegnante una risposta, riascoltando ogni tanto, prima di chiedere di nuovo. Ad alcuni bambini piace pensarci a lungo.",
+ "teacher.answer_questions": "Rispondi alle domande",
+ "teacher.show_board": "Scrivi sullo schermo",
+ "teacher.show_board.hint": "Mentre l'insegnante parla, l'esercizio e i passaggi sono scritti sullo schermo: ascoltare e leggere vanno bene insieme.",
+ "teacher.demo": "Mostra tutti gli argomenti",
+ "body.title": "Insegnante del corpo (nome provvisorio)",
+ "body.intro": "Il corpo, le famiglie e – più avanti – la pubertà, le relazioni e la sessualità, spiegati in modo oggettivo e adatto all'età, come a scuola. L'insegnante non chiede mai delle esperienze del bambino e non conserva nulla di personale – solo quali argomenti sono stati trattati.",
+ "body.not_reviewed": "Bozza: i testi sono tradotti automaticamente e non ancora revisionati da professionisti. Solo per test interni – non nel negozio Emkay prima della revisione.",
+ "body.status": "Stato",
+ "body.max_level": "Attivato per",
+ "body.max_level.hint": "L'insegnante è disattivato finché non scegli un livello. Scegli il livello più alto adatto all'età del bambino – i livelli inferiori sono inclusi. Il livello per adulti (come parlare con i bambini del corpo e della sessualità) è incluso quando l'insegnante è attivato. Imposta un codice di accesso sul pannello di controllo, così solo gli adulti possono modificarlo.",
+ "body.max_level.0": "Disattivato",
+ "body.max_level.1": "Livello 1 – Il mio corpo (circa 4–8 anni)",
+ "body.max_level.2": "Livello 2 – Il corpo cambia (circa 9–12 anni)",
+ "body.max_level.3": "Livello 3 – Sessualità e relazioni (circa 13–17 anni)",
+ "body.practice_count": "Domande per argomento",
+ "body.practice_count.hint": "Quante domande fa l'insegnante dopo aver spiegato.",
+ "body.answer_questions.hint": "Quando l'insegnante è attivato: rispondere a domande come «cos'è un utero?» – solo nel livello scelto – e proporre di saperne di più."
+}

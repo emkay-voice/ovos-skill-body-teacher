@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Gorputz-irakaslea (behin-behineko izena)",
+ "description": "Gorputza, familiak eta – geroago – nerabezaroa, harremanak eta sexualitatea, modu objektiboan eta adinari egokituta azalduta, eskolan bezala. Desaktibatuta dago guraso batek kontrol-panelean aktibatu arte. Zirriborroa: profesionalek oraindik ez dituzte testuak berrikusi.",
+ "examples": [
+  "Irakatsi gorputzari buruz",
+  "Landu dezagun nire gorputza nirea da",
+  "Nondik datoz haurtxoak?",
+  "Irakatsi familiak"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}

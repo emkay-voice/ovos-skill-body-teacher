@@ -1,0 +1,26 @@
+{
+ "skill_id": "ovos-skill-body-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+ "package_name": "ovos-skill-body-teacher",
+ "pip_spec": "ovos-skill-body-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Kroppslærer (arbeidsnavn)",
+ "description": "Kroppen, familier og – senere – pubertet, forhold og seksualitet, forklart saklig og alderstilpasset som på skolen. Slått av til en forelder slår den på i kontrollpanelet. Utkast: tekstene er ikke gjennomgått av fagfolk ennå.",
+ "examples": [
+  "Lær meg om kroppen",
+  "La oss øve på kroppen min er min",
+  "Hvor kommer babyer fra?",
+  "Lær meg om familier"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "body",
+  "families",
+  "teacher",
+  "kids",
+  "concept"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png"
+}
