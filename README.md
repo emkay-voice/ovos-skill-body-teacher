@@ -1,12 +1,12 @@
-# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Body Teacher (working name)
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Body Teacher (working name)
 
 > **Alpha, not reviewed – off until a parent turns it on.** None of the
 > texts have been read through by people who work with children yet
-> ([REVIEW.md](REVIEW.md)), and twelve of the fourteen languages are machine
+> ([REVIEW.md](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/REVIEW.md)), and twelve of the fourteen languages are machine
 > translated. It is out as an alpha, marked as not reviewed here, in the
 > control panel and in the Emkay store. Installed, it answers nothing about
 > the subject until a parent turns it on in the control panel and chooses the
-> highest level: read [the guide](docs/guide/README.md) first.
+> highest level: read [the guide](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/README.md) first.
 
 > **Alpha release.** 0.1.0a1 is on PyPI so it can be installed and tried. It is
 > a pre-release: there will be no final release until the texts have been
@@ -28,7 +28,7 @@ the shared library behind Emkay's teachers.
 
 ## A guide for parents and teachers
 
-[The guide](docs/guide/README.md) ([PDF](docs/guide/emkay-body-teacher-guide.pdf)) covers turning it on and choosing a level, how a lesson goes, a lesson word for word, the safety layer, and talking with your child yourself. It also has every topic with its board, what the teacher tells, every question, the answer and the explanation, plus the words it explains and the facts per country. Most of it is generated from the teacher itself (`tools/make_guide.py`), and it is a draft like the texts.
+[The guide](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/README.md) ([PDF](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/emkay-body-teacher-guide.pdf)) covers turning it on and choosing a level, how a lesson goes, a lesson word for word, the safety layer, and talking with your child yourself. It also has every topic with its board, what the teacher tells, every question, the answer and the explanation, plus the words it explains and the facts per country. Most of it is generated from the teacher itself (`tools/make_guide.py`), and it is a draft like the texts.
 
 ## Install
 
@@ -122,7 +122,7 @@ never picks it for a child by itself.
 
 The age of consent, advice lines and where to get help with nude images
 depend on the country in `location` (mycroft.conf). They're in
-[countries.json](countries.json), each with a source and the date it was
+[countries.json](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/countries.json), each with a source and the date it was
 checked. Denmark has Privatsnak, Sexlinien and Red Barnet's SletDet; the UK
 Report Remove; the US Take It Down. A country without an entry gets a general
 sentence and "a grown-up you feel safe with".
