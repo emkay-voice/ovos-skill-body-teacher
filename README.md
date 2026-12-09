@@ -1,11 +1,12 @@
 # <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Body Teacher (working name)
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
-> **Draft – for internal testing only.** None of the texts have been reviewed
-> by people who work with children yet ([REVIEW.md](REVIEW.md)). It won't go in
-> the Emkay store until they have.
+> **Alpha, not reviewed – off until a parent turns it on.** None of the
+> texts have been read through by people who work with children yet
+> ([REVIEW.md](REVIEW.md)), and twelve of the fourteen languages are machine
+> translated. It is out as an alpha, marked as not reviewed here, in the
+> control panel and in the Emkay store. Installed, it answers nothing about
+> the subject until a parent turns it on in the control panel and chooses the
+> highest level: read [the guide](docs/guide/README.md) first.
 
 > **Alpha release.** 0.1.0a1 is on PyPI so it can be installed and tried. It is
 > a pre-release: there will be no final release until the texts have been

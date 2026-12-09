@@ -1,8 +1,9 @@
 # Review
 
 **Status: not reviewed.** Every text in this skill is a draft. Until people
-who work with children have read and corrected them, the skill is for
-internal testing only and won't go in the Emkay store.
+who work with children have read and corrected them, it goes out only as
+alphas, off until a parent turns it on, and marked as not reviewed in the
+README, the control panel and the Emkay store.
 
 I'd like to ask an organisation like Sex & Samfund (who run Uge Sex), and
 the texts that overlap the Rights Teacher (my body is mine, safe grown-ups,

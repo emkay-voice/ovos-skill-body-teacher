@@ -7,7 +7,7 @@
  "teacher.demo": "Mostrar todos los temas",
  "body.title": "Profesor del cuerpo (nombre provisional)",
  "body.intro": "El cuerpo, las familias y – más adelante – la pubertad, las relaciones y la sexualidad, explicados de forma objetiva y adaptada a la edad, como en el colegio. El profesor nunca pregunta por las experiencias del niño y no guarda nada personal – solo qué temas se han visto.",
- "body.not_reviewed": "Borrador: los textos están traducidos automáticamente y aún no han sido revisados por profesionales. Solo para pruebas internas – no en la tienda de Emkay antes de la revisión.",
+ "body.not_reviewed": "Borrador, sin revisar: los textos están traducidos automáticamente y aún no los han revisado profesionales. Es una alfa, marcada también como sin revisar en la tienda de Emkay: pruébala junto con el niño y lee antes la guía.",
  "body.status": "Estado",
  "body.max_level": "Activado para",
  "body.max_level.hint": "El profesor está desactivado hasta que elijas un nivel. Elige el nivel más alto adecuado a la edad del niño – los niveles inferiores están incluidos. El nivel para adultos (cómo hablar con los niños del cuerpo y la sexualidad) está incluido cuando el profesor está activado. Pon un código de acceso en el panel de control para que solo los adultos puedan cambiarlo.",
