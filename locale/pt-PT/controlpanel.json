@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Tempo para pensar (segundos)",
- "teacher.answer_seconds.hint": "Quanto tempo o professor espera em silêncio por uma resposta, voltando a ouvir de vez em quando, antes de perguntar outra vez. Algumas crianças gostam de pensar muito.",
+ "teacher.answer_seconds.hint": "Quanto tempo o professor espera em silêncio por uma resposta, voltando a ouvir de vez em quando, antes de perguntar outra vez. Algumas pessoas gostam de pensar muito.",
  "teacher.answer_questions": "Responder a perguntas",
  "teacher.show_board": "Escrever no ecrã",
  "teacher.show_board.hint": "Enquanto o professor fala, o exercício e a resolução são escritos no ecrã: ouvir e ler combinam bem.",

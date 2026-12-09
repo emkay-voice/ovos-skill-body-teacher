@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Temps de réflexion (secondes)",
- "teacher.answer_seconds.hint": "Combien de temps le professeur attend une réponse en silence – en réécoutant de temps en temps – avant de reposer la question. Certains enfants aiment réfléchir longtemps.",
+ "teacher.answer_seconds.hint": "Combien de temps le professeur attend une réponse en silence – en réécoutant de temps en temps – avant de reposer la question. Certains aiment réfléchir longtemps.",
  "teacher.answer_questions": "Répondre aux questions",
  "teacher.show_board": "Écrire à l'écran",
  "teacher.show_board.hint": "Pendant que le professeur parle, l'exercice et le calcul s'écrivent à l'écran – entendre et lire vont bien ensemble.",

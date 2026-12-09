@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Betänketid (sekunder)",
- "teacher.answer_seconds.hint": "Hur länge läraren väntar tyst på ett svar – och lyssnar igen då och då – innan den frågar igen. Vissa barn vill tänka länge.",
+ "teacher.answer_seconds.hint": "Hur länge läraren väntar tyst på ett svar – och lyssnar igen då och då – innan den frågar igen. Vissa vill tänka länge.",
  "teacher.answer_questions": "Svara på frågor",
  "teacher.show_board": "Skriv på skärmen",
  "teacher.show_board.hint": "Medan läraren pratar står uppgiften och uträkningen på skärmen – att höra och läsa passar bra ihop.",

@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Pentsatzeko denbora (segundoak)",
- "teacher.answer_seconds.hint": "Irakasleak zenbat denbora itxaroten duen isilik erantzun baten zain, noizean behin berriro entzunez, berriro galdetu aurretik. Haur batzuei asko pentsatzea gustatzen zaie.",
+ "teacher.answer_seconds.hint": "Irakasleak zenbat denbora itxaroten duen isilik erantzun baten zain, noizean behin berriro entzunez, berriro galdetu aurretik. Batzuei asko pentsatzea gustatzen zaie.",
  "teacher.answer_questions": "Galderei erantzun",
  "teacher.show_board": "Pantailan idatzi",
  "teacher.show_board.hint": "Irakasleak hitz egiten duen bitartean, ariketa eta prozesua pantailan idazten dira: entzutea eta irakurtzea ondo doaz elkarrekin.",

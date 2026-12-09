@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Tempo per pensare (secondi)",
- "teacher.answer_seconds.hint": "Quanto aspetta in silenzio l'insegnante una risposta, riascoltando ogni tanto, prima di chiedere di nuovo. Ad alcuni bambini piace pensarci a lungo.",
+ "teacher.answer_seconds.hint": "Quanto aspetta in silenzio l'insegnante una risposta, riascoltando ogni tanto, prima di chiedere di nuovo. Ad alcuni piace pensarci a lungo.",
  "teacher.answer_questions": "Rispondi alle domande",
  "teacher.show_board": "Scrivi sullo schermo",
  "teacher.show_board.hint": "Mentre l'insegnante parla, l'esercizio e i passaggi sono scritti sullo schermo: ascoltare e leggere vanno bene insieme.",

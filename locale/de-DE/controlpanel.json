@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Bedenkzeit (Sekunden)",
- "teacher.answer_seconds.hint": "Wie lange der Lehrer still auf eine Antwort wartet – und ab und zu wieder zuhört –, bevor er noch einmal fragt. Manche Kinder denken gern lange nach.",
+ "teacher.answer_seconds.hint": "Wie lange der Lehrer still auf eine Antwort wartet – und ab und zu wieder zuhört –, bevor er noch einmal fragt. Manche denken gern lange nach.",
  "teacher.answer_questions": "Fragen beantworten",
  "teacher.show_board": "Auf den Bildschirm schreiben",
  "teacher.show_board.hint": "Während der Lehrer spricht, stehen Aufgabe und Rechenweg auf dem Bildschirm – Hören und Lesen passen gut zusammen.",

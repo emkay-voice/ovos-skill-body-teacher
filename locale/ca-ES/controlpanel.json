@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Temps per pensar (segons)",
- "teacher.answer_seconds.hint": "Quant temps espera el mestre en silenci una resposta, tornant a escoltar de tant en tant, abans de tornar a preguntar. A alguns infants els agrada pensar-hi molt.",
+ "teacher.answer_seconds.hint": "Quant temps espera el mestre en silenci una resposta, tornant a escoltar de tant en tant, abans de tornar a preguntar. A algunes persones els agrada pensar-hi molt.",
  "teacher.answer_questions": "Respondre preguntes",
  "teacher.show_board": "Escriure a la pantalla",
  "teacher.show_board.hint": "Mentre el mestre parla, l'exercici i el procediment s'escriuen a la pantalla: escoltar i llegir van bé junts.",

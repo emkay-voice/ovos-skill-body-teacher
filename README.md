@@ -171,7 +171,7 @@ check that they follow the English files.
 **Education**
 
 ## Tags
-#education #body #families #teacher #kids
+#education #body #families #teacher #family
 
 ## License
 

@@ -1,6 +1,6 @@
 {
  "teacher.answer_seconds": "Tenketid (sekunder)",
- "teacher.answer_seconds.hint": "Hvor lenge læreren venter stille på et svar – og lytter igjen nå og da – før den spør igjen. Noen barn liker å tenke lenge.",
+ "teacher.answer_seconds.hint": "Hvor lenge læreren venter stille på et svar – og lytter igjen nå og da – før den spør igjen. Noen liker å tenke lenge.",
  "teacher.answer_questions": "Svar på spørsmål",
  "teacher.show_board": "Skriv på skjermen",
  "teacher.show_board.hint": "Mens læreren snakker, står oppgaven og utregningen på skjermen – å høre og lese passer godt sammen.",
