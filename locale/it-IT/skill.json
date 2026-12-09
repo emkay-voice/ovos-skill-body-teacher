@@ -5,7 +5,7 @@
  "pip_spec": "ovos-skill-body-teacher",
  "license": "Apache-2.0",
  "author": "emkay-voice",
- "name": "Insegnante del corpo (nome provvisorio)",
+ "name": "Insegnante del corpo",
  "description": "Il corpo, le famiglie e – più avanti – la pubertà, le relazioni e la sessualità, spiegati in modo oggettivo e adatto all'età, come a scuola. Disattivato finché un genitore non lo attiva nel pannello di controllo. Bozza: i testi non sono ancora stati revisionati da professionisti.",
  "examples": [
   "Insegnami il corpo.",

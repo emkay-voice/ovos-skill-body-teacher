@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-body-teacher"
-version = "0.1.0a6"
+version = "0.1.0a7"
 description = "A calm, factual teacher of the body, boundaries and families – and later puberty, relationships and sexuality – right for the child's age, as at school. Off until a parent turns it on. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}

@@ -5,7 +5,7 @@
  "pip_spec": "ovos-skill-body-teacher",
  "license": "Apache-2.0",
  "author": "emkay-voice",
- "name": "Körper-Lehrer (Arbeitsname)",
+ "name": "Körper-Lehrer",
  "description": "Der Körper, Familien und – später – Pubertät, Beziehungen und Sexualität, sachlich und altersgerecht erklärt, wie in der Schule. Aus, bis ein Elternteil ihn im Kontrollzentrum einschaltet. Entwurf: Die Texte sind noch nicht von Fachleuten geprüft.",
  "examples": [
   "Bring mir den Körper bei.",

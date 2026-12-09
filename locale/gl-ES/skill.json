@@ -5,7 +5,7 @@
  "pip_spec": "ovos-skill-body-teacher",
  "license": "Apache-2.0",
  "author": "emkay-voice",
- "name": "Mestre do corpo (nome provisional)",
+ "name": "Mestre do corpo",
  "description": "O corpo, as familias e – máis adiante – a puberdade, as relacións e a sexualidade, explicados de forma obxectiva e axeitada á idade, como na escola. Desactivado ata que un pai ou unha nai o active no panel de control. Borrador: os textos aínda non foron revisados por profesionais.",
  "examples": [
   "Ensíname sobre o corpo.",
