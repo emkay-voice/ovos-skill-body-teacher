@@ -5,7 +5,7 @@
  "pip_spec": "ovos-skill-body-teacher",
  "license": "Apache-2.0",
  "author": "emkay-voice",
- "name": "Profesor del cuerpo (nombre provisional)",
+ "name": "Profesor del cuerpo",
  "description": "El cuerpo, las familias y – más adelante – la pubertad, las relaciones y la sexualidad, explicados de forma objetiva y adaptada a la edad, como en el colegio. Desactivado hasta que un padre o una madre lo active en el panel de control. Borrador: los textos aún no han sido revisados por profesionales.",
  "examples": [
   "Enséñame sobre el cuerpo.",

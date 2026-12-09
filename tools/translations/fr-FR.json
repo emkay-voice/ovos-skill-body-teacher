@@ -620,7 +620,7 @@
 "relations malsaines"
 ],
 "_skill": {
-"name": "Professeur du corps (nom provisoire)",
+"name": "Professeur du corps",
 "description": "Le corps, les familles et – plus tard – la puberté, les relations et la sexualité, expliqués de façon factuelle et adaptée à l'âge, comme à l'école. Désactivé jusqu'à ce qu'un parent l'active dans le panneau de contrôle. Brouillon : les textes n'ont pas encore été relus par des professionnels.",
 "examples": [
 "Apprends-moi le corps",
@@ -630,7 +630,7 @@
 ]
 },
 "_panel": {
-"body.title": "Professeur du corps (nom provisoire)",
+"body.title": "Professeur du corps",
 "body.intro": "Le corps, les familles et – plus tard – la puberté, les relations et la sexualité, expliqués de façon factuelle et adaptée à l'âge, comme à l'école. Le professeur ne pose jamais de questions sur les expériences de l'enfant et ne garde rien de personnel – seulement les sujets déjà vus.",
 "body.not_reviewed": "Brouillon : les textes sont traduits automatiquement et n'ont pas encore été relus par des professionnels. Pour des tests internes uniquement – pas dans la boutique Emkay avant relecture.",
 "body.status": "État",

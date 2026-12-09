@@ -5,7 +5,7 @@
  "pip_spec": "ovos-skill-body-teacher",
  "license": "Apache-2.0",
  "author": "emkay-voice",
- "name": "Kroppslärare (arbetsnamn)",
+ "name": "Kroppslärare",
  "description": "Kroppen, familjer och – senare – pubertet, relationer och sexualitet, förklarat sakligt och åldersanpassat som i skolan. Avstängd tills en förälder slår på den i kontrollpanelen. Utkast: texterna är inte granskade av experter ännu.",
  "examples": [
   "Lär mig om kroppen.",

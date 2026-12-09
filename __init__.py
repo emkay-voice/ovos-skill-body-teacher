@@ -1,4 +1,4 @@
-"""Body Teacher (working name): the body, families and – later – puberty,
+"""Body Teacher: the body, families and – later – puberty,
 relationships and sexuality, taught calmly and factually, as at school.
 
 Built on ovos-teacher-core. What makes it different from the other teachers:

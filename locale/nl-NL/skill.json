@@ -5,7 +5,7 @@
  "pip_spec": "ovos-skill-body-teacher",
  "license": "Apache-2.0",
  "author": "emkay-voice",
- "name": "Lichaamsleraar (werknaam)",
+ "name": "Lichaamsleraar",
  "description": "Het lichaam, gezinnen en – later – puberteit, relaties en seksualiteit, feitelijk en passend bij de leeftijd uitgelegd zoals op school. Uitgeschakeld tot een ouder hem aanzet in het configuratiescherm. Concept: de teksten zijn nog niet nagekeken door deskundigen.",
  "examples": [
   "Leer me over het lichaam.",

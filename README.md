@@ -1,4 +1,4 @@
-# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Body Teacher (working name)
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Body Teacher
 
 > **Alpha, not reviewed – off until a parent turns it on.** None of the
 > texts have been read through by people who work with children yet
