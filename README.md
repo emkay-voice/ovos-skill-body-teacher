@@ -154,6 +154,34 @@ answers questions asked of the assistant (only when turned on, only within the
 level), and whether it writes on the screen. The board always says the texts
 are a draft.
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-body-teacher.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `max_level` | `"0"` | The highest level the teacher is turned on for; the lower ones are included. `"0"`: off. `"1"`: my body (about 4–8 years). `"2"`: the body changes (about 9–12). `"3"`: sexuality and relationships (about 13–17) |
+| `practice_count` | `4` | Questions per topic, 2–8 |
+| `answer_seconds` | `60` | How long the teacher waits for an answer before asking again, 20–300 seconds |
+| `answer_questions` | `true` | When the teacher is on: answer questions about the body, only within the chosen level |
+| `show_board` | `true` | Write on the screen while the teacher talks |
+| `learners_file` | not set | Another file for the learners and their progress than the one all the teachers share |
+
+For example, level 1 for a child of about 4–8, with more time to think:
+
+```json
+{
+  "max_level": "1",
+  "answer_seconds": 120
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work from the next lesson; restart OpenVoiceOS after changing `learners_file`.
+
+The teacher is off until a grown-up chooses a level. Choose the highest one that fits the child's age, and
+remember that the texts are a draft.
+
 ## Languages
 
 Danish and English are written by hand. The other Emkay languages – German,
